@@ -7,7 +7,7 @@
 <style>
   html,body{margin:0;background:transparent;font-family:"Pretendard","Noto Sans KR",system-ui,sans-serif}
   .board{border-radius:12px;background:#1E1A1C;color:#fff;padding:6px 0;overflow:hidden}
-  .row{display:grid;grid-template-columns:120px minmax(0,1fr) 72px 84px 96px 96px;gap:14px;padding:11px 18px;align-items:center;border-bottom:1px solid #2C2629}
+  .row{display:grid;grid-template-columns:120px minmax(0,1fr) 68px 178px 90px;gap:14px;padding:11px 18px;align-items:center;border-bottom:1px solid #2C2629}
   .head{font-size:12px;color:#9A9094;border-bottom:1px solid #3A3336;padding-top:9px;padding-bottom:9px}
   .name{font-size:14px;font-weight:700}
   .vid{display:flex;flex-direction:column;gap:3px;min-width:0}
@@ -16,21 +16,23 @@
   .vid .s{font-size:12px;color:#B8AEB2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .ago{font-size:12.5px;color:#B8AEB2}
   .num{font-size:13.5px;text-align:right}
-  .spd{font-size:14px;font-weight:700;text-align:right;color:#B8AEB2}
-  .spd.up{color:#FF6B6B}
+  .vw{display:flex;align-items:baseline;justify-content:flex-end;gap:8px;white-space:nowrap}
+  .pct{font-size:13px;font-weight:700;padding:2px 7px;border-radius:6px;background:#2C2629;color:#B8AEB2}
+  .pct.up{background:rgba(255,107,107,.15);color:#FF6B6B}
+  .vw small{display:block;font-size:10.5px;color:#9A9094;text-align:right}
   .spark{display:flex;align-items:flex-end;gap:3px;height:24px}
   .spark i{flex:1;border-radius:1px;background:#4A4346}
   .spark i.last{background:#F7B6CB}
   .legend{display:flex;flex-wrap:wrap;gap:16px;padding:9px 18px;font-size:12px;color:#9A9094}
   .legend b{color:#FF6B6B}
-  @media (max-width:720px){.row{grid-template-columns:96px minmax(0,1fr) 80px}.row>:nth-child(3),.row>:nth-child(4),.row>:nth-child(6){display:none}}
+  @media (max-width:720px){.row{grid-template-columns:96px minmax(0,1fr) 80px}.row>:nth-child(3),.row>:nth-child(5){display:none}}
 </style>
 </head>
 <body>
 <div class="board">
-  <div class="row head"><span>채널</span><span>최신 롱폼 · 한 줄 요약</span><span>업로드</span><span style="text-align:right">조회수</span><span style="text-align:right">평소 대비</span><span>최근 영상 조회수</span></div>
+  <div class="row head"><span>채널</span><span>최신 롱폼 · 한 줄 요약</span><span>업로드</span><span style="text-align:right">조회수 · 시간당 속도</span><span>최근 영상 조회수</span></div>
   <div id="rows"></div>
-  <div class="legend"><span>평소 대비 = 이 영상 조회수 ÷ 그 채널 최근 롱폼 조회수 중앙값</span><span><b>▲</b> 업로드 직후인데 이미 평소 이상</span><span id="upd"></span></div>
+  <div class="legend"><span>% = 업로드 후 시간당 조회수 ÷ 1만 회 (시간당 1만 회 = 100%)</span><span><b>▲</b> 100% 이상</span><span id="upd"></span></div>
 </div>
 <script>
 (async () => {
@@ -39,14 +41,15 @@
   let d;
   try { d = await (await fetch('../data/rivals.json?t=' + Date.now(), { cache: 'no-store' })).json(); }
   catch (e) { document.getElementById('rows').innerHTML = '<div class="row"><span class="ago">데이터를 불러오지 못했어요</span></div>'; return; }
-  const ch = (d.channels || []).map(c => ({ ...c, reach: c.median ? c.views / c.median : null })).sort((a, b) => (b.reach ?? -1) - (a.reach ?? -1));
+  const base = Date.parse(d.collected || '') || Date.now();
+  const ch = (d.channels || []).map(c => { const h = Math.max(1, (base - Date.parse(c.published)) / 36e5); return { ...c, h, rate: c.views / h }; }).sort((a, b) => b.rate - a.rate);
   document.getElementById('rows').innerHTML = ch.map(c => {
-    const up = c.reach != null && c.reach >= 1;
-    const pct = c.reach == null ? '—' : (up ? '▲ ' : '') + Math.round(c.reach * 100) + '%';
+    const pct = Math.round(c.rate / 10000 * 100);
+    const up = pct >= 100;
     const sp = Array.isArray(c.spark) && c.spark.length ? c.spark : [1];
     const mx = Math.max(1, ...sp);
     const href = /^https:\/\/www\.youtube\.com\//.test(c.url || '') ? esc(c.url) : '#';
-    return `<div class="row"><span class="name">${esc(c.name)}</span><span class="vid"><a href="${href}" target="_blank" rel="noopener" title="${esc(c.title)}">${esc(c.title)}</a><span class="s">${esc(c.summary || '')}</span></span><span class="ago">${ago(c.published)}</span><span class="num">${Number(c.views).toLocaleString('ko-KR')}</span><span class="spd ${up ? 'up' : ''}">${pct}</span><span class="spark">${sp.map((v, i) => `<i class="${i === sp.length - 1 ? 'last' : ''}" style="height:${Math.max(3, Math.round(v / mx * 24))}px"></i>`).join('')}</span></div>`;
+    return `<div class="row"><span class="name">${esc(c.name)}</span><span class="vid"><a href="${href}" target="_blank" rel="noopener" title="${esc(c.title)}">${esc(c.title)}</a><span class="s">${esc(c.summary || '')}</span></span><span class="ago">${ago(c.published)}</span><span><span class="vw"><span class="num">${Number(c.views).toLocaleString('ko-KR')}</span><span class="pct ${up ? 'up' : ''}">${up ? '▲ ' : ''}${pct}%</span></span><small class="vw" style="display:block">시간당 ${Math.round(c.rate).toLocaleString('ko-KR')}회 · ${Math.round(c.h)}시간 기준</small></span><span class="spark">${sp.map((v, i) => `<i class="${i === sp.length - 1 ? 'last' : ''}" style="height:${Math.max(3, Math.round(v / mx * 24))}px"></i>`).join('')}</span></div>`;
   }).join('');
   if (d.updated) document.getElementById('upd').textContent = d.updated + ' 수집';
 })();
