@@ -7,49 +7,48 @@
 <style>
   html,body{margin:0;background:transparent;font-family:"Pretendard","Noto Sans KR",system-ui,sans-serif}
   .board{border-radius:12px;background:#1E1A1C;color:#fff;padding:6px 0;overflow:hidden}
-  .row{display:grid;grid-template-columns:130px minmax(0,1fr) 80px 90px 110px 96px;gap:14px;padding:11px 18px;align-items:center;border-bottom:1px solid #2C2629}
+  .row{display:grid;grid-template-columns:120px minmax(0,1fr) 72px 84px 96px 96px;gap:14px;padding:11px 18px;align-items:center;border-bottom:1px solid #2C2629}
   .head{font-size:12px;color:#9A9094;border-bottom:1px solid #3A3336;padding-top:9px;padding-bottom:9px}
   .name{font-size:14px;font-weight:700}
   .vid{display:flex;flex-direction:column;gap:3px;min-width:0}
-  .vid .t{font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff;text-decoration:none}
-  .vid a.t:hover{color:#F7B6CB}
+  .vid a{font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff;text-decoration:none}
+  .vid a:hover{color:#F7B6CB}
   .vid .s{font-size:12px;color:#B8AEB2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .ago{font-size:12.5px;color:#B8AEB2}
   .num{font-size:13.5px;text-align:right}
-  .spd{font-size:14.5px;font-weight:700;text-align:right}
-  .spd.up{color:#FF6B6B}.spd.down{color:#5B8DEF}.spd.na{color:#6E6569;font-weight:500}
-  .spark{display:flex;align-items:flex-end;gap:3px;height:22px}
+  .spd{font-size:14px;font-weight:700;text-align:right;color:#B8AEB2}
+  .spd.up{color:#FF6B6B}
+  .spark{display:flex;align-items:flex-end;gap:3px;height:24px}
   .spark i{flex:1;border-radius:1px;background:#4A4346}
-  .spark.up i{background:#FF6B6B}.spark.down i{background:#5B8DEF}
-  .wait .t,.wait .num{color:#6E6569}
+  .spark i.last{background:#F7B6CB}
   .legend{display:flex;flex-wrap:wrap;gap:16px;padding:9px 18px;font-size:12px;color:#9A9094}
-  .legend b.u{color:#FF6B6B}.legend b.d{color:#5B8DEF}
-  @media (max-width:720px){.row{grid-template-columns:100px minmax(0,1fr) 90px}.row>:nth-child(3),.row>:nth-child(4),.row>:nth-child(6){display:none}}
+  .legend b{color:#FF6B6B}
+  @media (max-width:720px){.row{grid-template-columns:96px minmax(0,1fr) 80px}.row>:nth-child(3),.row>:nth-child(4),.row>:nth-child(6){display:none}}
 </style>
 </head>
 <body>
 <div class="board">
-  <div class="row head"><span>채널</span><span>최신 영상 · 한 줄 요약</span><span>업로드</span><span style="text-align:right">조회수</span><span style="text-align:right">평소 대비 속도</span><span>48시간 추이</span></div>
+  <div class="row head"><span>채널</span><span>최신 롱폼 · 한 줄 요약</span><span>업로드</span><span style="text-align:right">조회수</span><span style="text-align:right">평소 대비</span><span>최근 영상 조회수</span></div>
   <div id="rows"></div>
-  <div class="legend"><span><b class="u">▲</b> 그 채널 평소보다 빠르게 오르는 중</span><span><b class="d">▼</b> 평소보다 느림</span><span id="upd">정렬: 평소 대비 속도 높은 순</span></div>
+  <div class="legend"><span>평소 대비 = 이 영상 조회수 ÷ 그 채널 최근 롱폼 조회수 중앙값</span><span><b>▲</b> 업로드 직후인데 이미 평소 이상</span><span id="upd"></span></div>
 </div>
 <script>
 (async () => {
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const ago = iso => { const h = (Date.now() - Date.parse(iso)) / 36e5; if (!isFinite(h)) return '—'; if (h < 1) return '방금'; if (h < 24) return Math.floor(h) + '시간 전'; return Math.floor(h / 24) + '일 전'; };
   let d;
   try { d = await (await fetch('../data/rivals.json?t=' + Date.now(), { cache: 'no-store' })).json(); }
   catch (e) { document.getElementById('rows').innerHTML = '<div class="row"><span class="ago">데이터를 불러오지 못했어요</span></div>'; return; }
-  const ch = (d.channels || []).slice().sort((a, b) => (b.speed ?? -1) - (a.speed ?? -1));
+  const ch = (d.channels || []).map(c => ({ ...c, reach: c.median ? c.views / c.median : null })).sort((a, b) => (b.reach ?? -1) - (a.reach ?? -1));
   document.getElementById('rows').innerHTML = ch.map(c => {
-    const has = c.title != null;
-    const dir = c.speed == null ? 'na' : c.speed >= 1 ? 'up' : 'down';
-    const spd = c.speed == null ? '연결 대기' : (dir === 'up' ? '▲ ' : '▼ ') + '×' + Number(c.speed).toFixed(1);
-    const sp = Array.isArray(c.spark) && c.spark.length ? c.spark : [4, 4, 4, 4, 4, 4, 4, 4];
+    const up = c.reach != null && c.reach >= 1;
+    const pct = c.reach == null ? '—' : (up ? '▲ ' : '') + Math.round(c.reach * 100) + '%';
+    const sp = Array.isArray(c.spark) && c.spark.length ? c.spark : [1];
     const mx = Math.max(1, ...sp);
-    const title = has ? (/^https?:\/\//.test(c.url || '') ? `<a class="t" href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a>` : `<span class="t">${esc(c.title)}</span>`) : '<span class="t">최신 영상 제목</span>';
-    return `<div class="row ${has ? '' : 'wait'}"><span class="name">${esc(c.name)}</span><span class="vid">${title}<span class="s">${esc(has ? (c.summary || '') : '유튜브 연결 후 한 줄 요약이 들어가요')}</span></span><span class="ago">${esc(c.ago || '—')}</span><span class="num">${c.views != null ? Number(c.views).toLocaleString('ko-KR') : '—'}</span><span class="spd ${dir}">${spd}</span><span class="spark ${c.speed == null ? '' : dir}">${sp.map(v => `<i style="height:${Math.max(3, Math.round(v / mx * 22))}px"></i>`).join('')}</span></div>`;
+    const href = /^https:\/\/www\.youtube\.com\//.test(c.url || '') ? esc(c.url) : '#';
+    return `<div class="row"><span class="name">${esc(c.name)}</span><span class="vid"><a href="${href}" target="_blank" rel="noopener" title="${esc(c.title)}">${esc(c.title)}</a><span class="s">${esc(c.summary || '')}</span></span><span class="ago">${ago(c.published)}</span><span class="num">${Number(c.views).toLocaleString('ko-KR')}</span><span class="spd ${up ? 'up' : ''}">${pct}</span><span class="spark">${sp.map((v, i) => `<i class="${i === sp.length - 1 ? 'last' : ''}" style="height:${Math.max(3, Math.round(v / mx * 24))}px"></i>`).join('')}</span></div>`;
   }).join('');
-  if (d.updated) document.getElementById('upd').textContent = d.updated + ' 기준 · 평소 대비 속도 높은 순';
+  if (d.updated) document.getElementById('upd').textContent = d.updated + ' 수집';
 })();
 </script>
 </body>
