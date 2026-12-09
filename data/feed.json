@@ -1,0 +1,13 @@
+{
+  "updated": "2026-12-09",
+  "items": [
+    {"region": "국내", "src": "보배드림 베스트", "date": "12/3", "title": "중국산 vs 독일산 차 비교 논쟁", "type": "궁금증", "voice": "중국차, 솔직히 독일차랑 비교가 되긴 해?", "angle": "같은 가격대 두 대를 나란히 놓고 직접 확인시켜 주기", "url": "https://m.bobaedream.co.kr/board/new_writing/best/22"},
+    {"region": "중국", "src": "Global Times", "date": "12월", "title": "광저우 모터쇼, 신차 115종 첫 공개 · 전시차 1,106대 중 707대가 친환경차", "type": "궁금증", "voice": "저 많은 중국 신차 중에 한국에 오는 건 뭐야?", "angle": "국내 출시 가능성 높은 3대만 골라 예상 가격까지", "url": "https://www.globaltimes.cn/page/202612/1375404.shtml"},
+    {"region": "국내", "src": "보배드림 베스트", "date": "11월 말", "title": "2026년형 국산 중형차, 출고 직후 결함과 수리 과정 공론화", "type": "가려운 곳", "voice": "나도 차 받는 날 뭘 확인해야 할지 모르겠어", "angle": "출고 당일 10분 체크리스트와 하자 발견 시 대처 순서", "url": "https://m.bobaedream.co.kr/board/bbs_view/best/1052099/2/39"},
+    {"region": "국내", "src": "보배드림 베스트", "date": "12/3", "title": "유럽은 이제 전기차가 더 많다는 글 화제", "type": "가려운 곳", "voice": "그래서 나는 지금 전기차 사도 되는 거야, 더 기다려야 해?", "angle": "보조금·충전·중고값 기준으로 지금 사도 되는 사람과 기다릴 사람 나눠주기", "url": "https://m.bobaedream.co.kr/board/new_writing/best/23"},
+    {"region": "미국", "src": "Motor1", "date": "12/4", "title": "포드, 독일 생산 전기차 단종 · 후속 모델로 대체 예정", "url": "https://motor1.com/news/?author_id=1974"},
+    {"region": "유럽", "src": "Motor1", "date": "12/4", "title": "르노 트윙고, \"2026년 최고의 자동차 디자인\" 선정", "url": "https://motor1.com/news/?author_id=1974"},
+    {"region": "중국", "src": "Motor1", "date": "12/4", "title": "\"세계에서 가장 강력한 양산차\" 양왕 U9 익스트림, 12/10 그란투리스모7 등장", "url": "https://motor1.com/tag/inkas/"},
+    {"region": "미국", "src": "Motor1", "date": "12/4", "title": "토요타 소형 랜드크루저, 토크 강화", "url": "https://motor1.com/news/?author_id=1974"}
+  ]
+}

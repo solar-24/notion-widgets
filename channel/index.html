@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>채널 성과</title>
+<style>
+  :root{--ink:#2F2A2C;--quiet:#6B6466;--line:#E8E2E4;--soft:#FAF8F9;--pink:#B8255A;--pink2:#F0C2D2;--blush:#FCE8EF;--up:#D6334A;--down:#3D6FD9}
+  html,body{margin:0;background:transparent;font-family:"Pretendard","Noto Sans KR",system-ui,sans-serif;color:var(--ink)}
+  .wrap{display:flex;flex-direction:column;gap:14px;padding:2px}
+  .kpis{border:1px solid var(--line);border-radius:12px;overflow:hidden;display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));background:#fff}
+  .k{padding:10px 14px;border-right:1px solid #F1ECEE;border-bottom:1px solid #F1ECEE;display:flex;flex-direction:column;gap:3px;min-width:0}
+  .k.ref{background:var(--soft)}
+  .k .l{font-size:12px;color:var(--quiet);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .k .row{display:flex;align-items:flex-end;justify-content:space-between;gap:6px}
+  .k .v{font-size:18px;font-weight:700;letter-spacing:-.3px;white-space:nowrap}
+  .k.pend .v{color:#B8AEB2}
+  .k .s{font-size:11.5px;color:var(--quiet);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .k .s.up{color:var(--up);font-weight:700}.k .s.down{color:var(--down);font-weight:700}
+  .bars{display:flex;align-items:flex-end;gap:2px;height:20px;width:38px;flex-shrink:0}
+  .bars i{flex:1;border-radius:1px;background:var(--pink2)}
+  .grid{display:flex;flex-wrap:wrap;gap:14px}
+  .card{flex:1 1 380px;min-width:0;border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fff;box-sizing:border-box}
+  h2{margin:0 0 10px;font-size:16px;font-weight:700}
+  .note{margin:-6px 0 12px;font-size:12px;color:var(--quiet)}
+  .vid{display:grid;grid-template-columns:44px 44px minmax(0,1fr) 70px;gap:10px;align-items:center;padding:8px 0;border-top:1px solid #F1ECEE;font-size:13.5px}
+  .vid .d{font-size:12px;color:var(--quiet)}
+  .tag{font-size:11.5px;font-weight:500;text-align:center;padding:2px 0;border-radius:6px}
+  .tag.long{background:var(--blush);color:#8A1E45}.tag.short{background:#EEF1F6;color:#3B4A63}
+  .vid .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .vid .n{font-weight:700;text-align:right}
+  .chart{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:end;height:190px}
+  .col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:190px}
+  .col b{font-size:12px;font-weight:500}
+  .col i{display:block;width:100%;max-width:44px;border-radius:6px 6px 2px 2px;background:var(--pink)}
+  .col i.partial{background:#D9CFD3}
+  .col span{font-size:12px;color:var(--quiet)}
+  .foot{font-size:11.5px;color:#9A9094;text-align:right}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kpis" id="kpis"></div>
+  <div class="grid">
+    <section class="card"><h2>최근 올린 영상</h2><div id="recent"></div></section>
+    <section class="card"><h2>조회수 추이</h2><p class="note">업로드 월별 영상 조회수 합계</p><div class="chart" id="chart"></div></section>
+  </div>
+  <div class="foot" id="foot"></div>
+</div>
+<script>
+(async () => {
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fmt = n => Number(n).toLocaleString('ko-KR');
+  let d;
+  try { d = await (await fetch('../data/channel.json?t=' + Date.now(), { cache: 'no-store' })).json(); }
+  catch (e) { document.getElementById('foot').textContent = '데이터를 불러오지 못했어요'; return; }
+
+  document.getElementById('kpis').innerHTML = (d.kpis || []).map(k => {
+    if (k.value == null) return `<div class="k pend"><span class="l">${esc(k.label)}</span><div class="row"><span class="v">—</span></div><span class="s">유튜브 연결 대기</span></div>`;
+    let bars = '';
+    if (Array.isArray(k.bars) && k.bars.length) {
+      const mx = Math.max(...k.bars);
+      bars = '<div class="bars">' + k.bars.map((v, i) => `<i style="height:${Math.max(3, Math.round(v / mx * 20))}px;${i === k.bars.length - 2 ? 'background:#B8255A' : i === k.bars.length - 1 ? 'background:#D9CFD3' : ''}"></i>`).join('') + '</div>';
+    }
+    const cls = k.dir === 'up' ? 'up' : k.dir === 'down' ? 'down' : '';
+    const arrow = k.dir === 'up' ? '▲ ' : k.dir === 'down' ? '▼ ' : '';
+    return `<div class="k ${k.dir ? '' : 'ref'}"><span class="l">${esc(k.label)}</span><div class="row"><span class="v">${esc(k.value)}</span>${bars}</div><span class="s ${cls}">${arrow}${esc(k.sub || '')}</span></div>`;
+  }).join('');
+
+  document.getElementById('recent').innerHTML = (d.recent || []).map(r =>
+    `<div class="vid"><span class="d">${esc(r.date)}</span><span class="tag ${r.fmt === '쇼츠' ? 'short' : 'long'}">${esc(r.fmt)}</span><span class="t">${esc(r.title)}</span><span class="n">${fmt(r.views)}</span></div>`
+  ).join('');
+
+  const months = d.months || [];
+  const mx = Math.max(1, ...months.map(m => m.views));
+  document.getElementById('chart').innerHTML = months.map(m =>
+    `<div class="col"><b>${(m.views / 10000).toFixed(1)}만</b><i class="${m.partial ? 'partial' : ''}" style="height:${Math.max(4, Math.round(m.views / mx * 140))}px"></i><span>${esc(m.name)}${m.partial ? ' (진행중)' : ''}</span></div>`
+  ).join('');
+
+  document.getElementById('foot').textContent = (d.updated ? d.updated + ' 기준' : '') + ' · 상승 ▲ 빨강, 하락 ▼ 파랑';
+})();
+</script>
+</body>
+</html>

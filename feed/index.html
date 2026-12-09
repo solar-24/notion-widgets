@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인사이트 피드</title>
+<style>
+  :root{--ink:#2F2A2C;--quiet:#6B6466;--line:#E8E2E4;--pink:#B8255A}
+  html,body{margin:0;background:transparent;font-family:"Pretendard","Noto Sans KR",system-ui,sans-serif;color:var(--ink)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:2px 2px 12px}
+  .chip{font:inherit;font-size:13px;padding:6px 14px;border-radius:16px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;min-height:34px}
+  .chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;padding:2px}
+  article{border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:9px;background:#fff}
+  .meta{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--quiet)}
+  .rg{padding:2px 8px;border-radius:6px;font-weight:700}
+  .title{font-size:15px;font-weight:700;line-height:1.45}
+  .ins{display:flex;flex-direction:column;gap:6px;background:#FCE8EF;border-radius:8px;padding:10px 12px}
+  .ins .top{display:flex;align-items:center;gap:6px;font-size:11.5px;color:#8A1E45}
+  .ty{font-weight:700;border-radius:5px;padding:1px 7px}
+  .voice{font-size:14px;font-weight:700;color:#5C1530;line-height:1.45}
+  .angle{font-size:13px;color:#5C1530;line-height:1.5}
+  .brief{font-size:12.5px;color:var(--quiet)}
+  a.src{align-self:flex-end;font-size:13px;color:var(--quiet);text-decoration:none}
+  a.src:hover{color:var(--pink)}
+  .foot{margin:12px 2px 2px;font-size:12px;color:var(--quiet)}
+</style>
+</head>
+<body>
+<div class="chips" id="chips"></div>
+<div class="grid" id="grid"></div>
+<p class="foot" id="foot"></p>
+<script>
+(async () => {
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const R = { '국내': ['#FCE8EF', '#8A1E45'], '미국': ['#EEF1F6', '#3B4A63'], '유럽': ['#ECF3EE', '#2E5A3C'], '중국': ['#FBF0E4', '#7A4A12'] };
+  const T = { '궁금증': ['#EEE9F8', '#4B3A7A'], '가려운 곳': ['#FBEBDD', '#7A3E0F'], '도움 정보': ['#E4F2EA', '#1F5A38'] };
+  let d;
+  try { d = await (await fetch('../data/feed.json?t=' + Date.now(), { cache: 'no-store' })).json(); }
+  catch (e) { document.getElementById('foot').textContent = '피드를 불러오지 못했어요'; return; }
+  const items = d.items || [];
+  let filter = '전체';
+  const chips = ['전체', '국내', '미국', '유럽', '중국', '인사이트만'];
+  const draw = () => {
+    document.getElementById('chips').innerHTML = chips.map(c => `<button class="chip ${c === filter ? 'on' : ''}" data-c="${c}">${c}</button>`).join('');
+    const list = items.filter(it => filter === '전체' || (filter === '인사이트만' ? !!it.type : it.region === filter));
+    document.getElementById('grid').innerHTML = list.map((it, i) => {
+      const rg = R[it.region] || ['#F3F1F2', '#2F2A2C'];
+      const ty = T[it.type] || ['#fff', '#2F2A2C'];
+      const href = /^https?:\/\//.test(it.url || '') ? esc(it.url) : '#';
+      const ins = it.type
+        ? `<div class="ins"><div class="top"><span class="ty" style="background:${ty[0]};color:${ty[1]}">${esc(it.type)}</span>시청자 속마음</div><span class="voice">“${esc(it.voice)}”</span><span class="angle">→ ${esc(it.angle)}</span></div>`
+        : '<span class="brief">단신 · 혼자서는 약해요, 다른 소식과 묶어보세요</span>';
+      return `<article><div class="meta"><span class="rg" style="background:${rg[0]};color:${rg[1]}">${esc(it.region)}</span><span>${esc(it.src)}</span><span>·</span><span>${esc(it.date)}</span></div><span class="title">${esc(it.title)}</span>${ins}<a class="src" href="${href}" target="_blank" rel="noopener">원문 ↗</a></article>`;
+    }).join('');
+    document.querySelectorAll('.chip').forEach(b => b.onclick = () => { filter = b.dataset.c; draw(); });
+  };
+  draw();
+  document.getElementById('foot').textContent = (d.updated ? d.updated + ' 수집 · ' : '') + '속마음과 각도는 Claude 제안 · 마음에 드는 소식은 Claude에게 "피드에서 ○○ 인박스로" 라고 말하면 인박스 아이디어로 넣어 드려요';
+})();
+</script>
+</body>
+</html>
