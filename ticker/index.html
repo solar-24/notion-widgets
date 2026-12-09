@@ -20,22 +20,25 @@
   .flag{font-size:11px;color:#B8AEB2}
   .date{color:#B8AEB2;font-size:12px}
   .empty{font-size:13px;color:#B8AEB2}
-  .go{flex-shrink:0;display:inline-flex;align-items:center;gap:4px;height:100%;padding:0 14px;border:0;border-left:1px solid #4A4346;font-size:12px;font-weight:700;color:#2F2A2C;background:#03C75A;text-decoration:none}
-  .go:hover{color:#fff}
-  .links{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}
-  .links .grp{font-size:11.5px;font-weight:700;color:#6B6466;margin:0 2px 0 6px}
-  .links .grp:first-child{margin-left:0}
-  .links a.l{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:13px;border:1px solid #E8E2E4;background:#fff;color:#2F2A2C;font-size:12px;text-decoration:none;white-space:nowrap}
-  .links a.l:hover{border-color:#B8255A;color:#B8255A}
+  .tiles{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:10px;padding:2px}
+  .tiles::-webkit-scrollbar{height:4px}.tiles::-webkit-scrollbar-thumb{background:#E8E2E4;border-radius:2px}
+  .grp{flex-shrink:0;display:flex;align-items:center;padding:0 4px 0 2px;font-size:11px;font-weight:700;color:#B8255A;letter-spacing:.5px;writing-mode:horizontal-tb}
+  .grp+.tile{margin-left:-2px}
+  a.tile{flex-shrink:0;display:flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:12px;background:#fff;border:1px solid #F0E6EA;color:#2F2A2C;text-decoration:none;box-shadow:0 1px 2px rgba(47,42,44,.06);transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease}
+  a.tile:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(184,37,90,.16);border-color:#F7B6CB}
+  .badge{width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:11.5px;font-weight:800;color:#fff;letter-spacing:-.3px;flex-shrink:0}
+  .tx{display:flex;flex-direction:column;line-height:1.25}
+  .tx b{font-size:12.5px;font-weight:700;white-space:nowrap}
+  .tx i{font-style:normal;font-size:11px;color:#9A9094;white-space:nowrap}
+  .sep{flex-shrink:0;width:1px;background:#F0E6EA;margin:4px 2px}
 </style>
 </head>
 <body>
 <div class="bar">
   <span class="label">이슈 레이더</span>
   <div class="viewport"><div class="track" id="track"><span class="empty">불러오는 중…</span></div></div>
-  <a class="go" href="https://news.naver.com/breakingnews/section/103/239" target="_blank" rel="noopener" title="네이버 뉴스 자동차/시승기 섹션">네이버 자동차 ↗</a>
 </div>
-<div class="links"><span class="grp">국내</span><a class="l" href="https://news.naver.com/breakingnews/section/103/239" target="_blank" rel="noopener">네이버 자동차 뉴스</a><a class="l" href="https://m.bobaedream.co.kr/board/new_writing/best" target="_blank" rel="noopener">보배드림 베스트</a><a class="l" href="https://www.clien.net/service/board/cm_car" target="_blank" rel="noopener">클리앙 굴러간당</a><a class="l" href="https://www.motorgraph.com/" target="_blank" rel="noopener">모터그래프</a><span class="grp">해외</span><a class="l" href="https://www.motor1.com/news/" target="_blank" rel="noopener">Motor1</a><a class="l" href="https://www.carscoops.com/" target="_blank" rel="noopener">Carscoops</a><a class="l" href="https://www.topgear.com/car-news" target="_blank" rel="noopener">Top Gear</a><a class="l" href="https://www.auto-motor-und-sport.de/news/" target="_blank" rel="noopener">auto motor und sport</a><a class="l" href="https://cnevpost.com/" target="_blank" rel="noopener">CnEVPost</a><a class="l" href="https://carnewschina.com/" target="_blank" rel="noopener">CarNewsChina</a><span class="grp">트렌드</span><a class="l" href="https://trends.google.com/trending?geo=KR&category=1" target="_blank" rel="noopener">구글 트렌드 자동차</a><a class="l" href="https://datalab.naver.com/" target="_blank" rel="noopener">네이버 데이터랩</a><a class="l" href="https://trends.realize.com/trending-topics" target="_blank" rel="noopener">Realize Trends</a></div>
+<div class="tiles"><span class="grp">국내</span><a class="tile" href="https://news.naver.com/breakingnews/section/103/239" target="_blank" rel="noopener"><span class="badge" style="background:#03C75A">N</span><span class="tx"><b>네이버 자동차</b><i>뉴스 · 시승기</i></span></a><a class="tile" href="https://m.bobaedream.co.kr/board/new_writing/best" target="_blank" rel="noopener"><span class="badge" style="background:#1F4E9E">보</span><span class="tx"><b>보배드림</b><i>커뮤니티 베스트</i></span></a><a class="tile" href="https://www.clien.net/service/board/cm_car" target="_blank" rel="noopener"><span class="badge" style="background:#4A6CD4">C</span><span class="tx"><b>클리앙</b><i>굴러간당</i></span></a><a class="tile" href="https://www.motorgraph.com/" target="_blank" rel="noopener"><span class="badge" style="background:#E2231A">M</span><span class="tx"><b>모터그래프</b><i>많이 본 뉴스</i></span></a><span class="sep"></span><span class="grp">해외</span><a class="tile" href="https://www.motor1.com/news/" target="_blank" rel="noopener"><span class="badge" style="background:#D0021B">M1</span><span class="tx"><b>Motor1</b><i>미국</i></span></a><a class="tile" href="https://www.carscoops.com/" target="_blank" rel="noopener"><span class="badge" style="background:#2F2A2C">CS</span><span class="tx"><b>Carscoops</b><i>미국 · 스파이샷</i></span></a><a class="tile" href="https://www.topgear.com/car-news" target="_blank" rel="noopener"><span class="badge" style="background:#F2B705">TG</span><span class="tx"><b>Top Gear</b><i>영국</i></span></a><a class="tile" href="https://www.auto-motor-und-sport.de/news/" target="_blank" rel="noopener"><span class="badge" style="background:#B0122B">ams</span><span class="tx"><b>auto motor und sport</b><i>독일</i></span></a><a class="tile" href="https://cnevpost.com/" target="_blank" rel="noopener"><span class="badge" style="background:#0A7CFF">EV</span><span class="tx"><b>CnEVPost</b><i>중국 전기차</i></span></a><a class="tile" href="https://carnewschina.com/" target="_blank" rel="noopener"><span class="badge" style="background:#E4572E">CN</span><span class="tx"><b>CarNewsChina</b><i>중국 신차</i></span></a><span class="sep"></span><span class="grp">트렌드</span><a class="tile" href="https://trends.google.com/trending?geo=KR&category=1" target="_blank" rel="noopener"><span class="badge" style="background:#4285F4">G</span><span class="tx"><b>구글 트렌드</b><i>자동차 · 한국</i></span></a><a class="tile" href="https://datalab.naver.com/" target="_blank" rel="noopener"><span class="badge" style="background:#00B85C">D</span><span class="tx"><b>네이버 데이터랩</b><i>검색어 트렌드</i></span></a><a class="tile" href="https://trends.realize.com/trending-topics" target="_blank" rel="noopener"><span class="badge" style="background:#0B5D4B">R</span><span class="tx"><b>Realize Trends</b><i>해외 인기 토픽</i></span></a></div>
 <script>
 (async () => {
   const track = document.getElementById('track');
