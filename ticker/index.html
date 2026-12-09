@@ -20,12 +20,15 @@
   .flag{font-size:11px;color:#B8AEB2}
   .date{color:#B8AEB2;font-size:12px}
   .empty{font-size:13px;color:#B8AEB2}
+  .go{flex-shrink:0;display:inline-flex;align-items:center;gap:4px;height:100%;padding:0 14px;border:0;border-left:1px solid #4A4346;font-size:12px;font-weight:700;color:#2F2A2C;background:#03C75A;text-decoration:none}
+  .go:hover{color:#fff}
 </style>
 </head>
 <body>
 <div class="bar">
   <span class="label">이슈 레이더</span>
   <div class="viewport"><div class="track" id="track"><span class="empty">불러오는 중…</span></div></div>
+  <a class="go" href="https://news.naver.com/breakingnews/section/103/239" target="_blank" rel="noopener" title="네이버 뉴스 자동차/시승기 섹션">네이버 자동차 ↗</a>
 </div>
 <script>
 (async () => {
