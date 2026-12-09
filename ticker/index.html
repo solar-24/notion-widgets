@@ -15,7 +15,9 @@
   @media (prefers-reduced-motion:reduce){.track{animation:none}}
   a{display:inline-flex;align-items:center;gap:8px;padding:0 22px;white-space:nowrap;color:#fff;font-size:13px;text-decoration:none;border-right:1px solid #4A4346}
   a:hover{color:#F7B6CB}
-  .src{font-size:11.5px;padding:1px 7px;border-radius:5px;background:#F7B6CB;color:#2F2A2C}
+  .src{font-size:11.5px;padding:1px 7px;border-radius:5px;background:#F7B6CB;color:#2F2A2C;white-space:nowrap}
+  .src.r-미국{background:#BFD3F5}.src.r-유럽{background:#BFE3C9}.src.r-중국{background:#F7D4A8}.src.r-일본{background:#DCC8EC}
+  .flag{font-size:11px;color:#B8AEB2}
   .date{color:#B8AEB2;font-size:12px}
   .empty{font-size:13px;color:#B8AEB2}
 </style>
@@ -36,7 +38,7 @@
     if (!items.length) { track.innerHTML = '<span class="empty">오늘 수집된 이슈가 없어요</span>'; return; }
     const html = items.map(i => {
       const href = /^https?:\/\//.test(i.url || '') ? esc(i.url) : '#';
-      return `<a href="${href}" target="_blank" rel="noopener"><span class="src">${esc(i.src || '')}</span>${esc(i.title)}<span class="date">${esc(i.date || '')}</span></a>`;
+      return `<a href="${href}" target="_blank" rel="noopener"><span class="src r-${esc(i.region || '국내')}">${esc(i.region ? i.region + ' · ' : '')}${esc(i.src || '')}</span>${esc(i.title)}<span class="date">${esc(i.date || '')}</span></a>`;
     }).join('');
     track.innerHTML = html + html;
     track.style.setProperty('--dur', Math.max(20, items.length * 8) + 's');

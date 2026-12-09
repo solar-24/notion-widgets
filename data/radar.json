@@ -2,52 +2,116 @@
  "updated": "2026-12-10",
  "items": [
   {
+   "region": "국내",
    "src": "보배드림",
    "title": "고속도로 1차로로 계속 달리면 이런 사고 납니다 (블박)",
    "date": "12/9",
    "url": "https://m.bobaedream.co.kr/board/bbs_view/best/1053846/2/1"
   },
   {
+   "region": "미국",
+   "src": "Carscoops",
+   "title": "리비안, R2 기반 로보택시 'D2' 공개 · 원하는 곳까지 핸즈프리 주행",
+   "date": "12/9",
+   "url": "https://www.carscoops.com/2340872/rivian-r2-d2-point-to-point-robotaxi/"
+  },
+  {
+   "region": "유럽",
+   "src": "Top Gear",
+   "title": "AMG '해머' 부활 · 800마력 세단·왜건",
+   "date": "12/8",
+   "url": "https://www.topgear.com/car-news/retro/amg-hammer-making-a-comeback-800bhp-200mph-saloon-and-wagon"
+  },
+  {
+   "region": "중국",
+   "src": "CnEVPost",
+   "title": "지커, 글로벌 누적 인도 100만 대 돌파",
+   "date": "12/8",
+   "url": "https://cnevpost.com/2026/12/08/zeekr-surpasses-1-million-global-deliveries/"
+  },
+  {
+   "region": "국내",
+   "src": "모터그래프",
+   "title": "현대 더 뉴 싼타페 티저 최초 공개",
+   "date": "많이 본 뉴스",
+   "url": "https://www.motorgraph.com/news/articleView.html?idxno=45084"
+  },
+  {
+   "region": "미국",
+   "src": "Carscoops",
+   "title": "미 NHTSA, 신형 테슬라 급발진 주장 조사 종결",
+   "date": "12/9",
+   "url": "https://www.carscoops.com/2340765/tesla-nhtsa-unintended-acceleration/"
+  },
+  {
+   "region": "유럽",
+   "src": "Top Gear",
+   "title": "671마력 전기 AMG C53 · 가짜 기어 변속에 6기통 사운드까지",
+   "date": "12/9",
+   "url": "https://www.topgear.com/car-news/electric/fake-gearshifts-fake-6cyl-noise-meet-671bhp-electric-mercedes-amg-c53"
+  },
+  {
+   "region": "중국",
+   "src": "CnEVPost",
+   "title": "샤오미 자동차, 11월 51,254대 인도 · 역대 최다",
+   "date": "12/8",
+   "url": "https://cnevpost.com/2026/12/08/xiaomi-auto-delivers-51254-vehicles-nov-2026/"
+  },
+  {
+   "region": "국내",
    "src": "보배드림",
    "title": "시내버스 무리한 차선 변경, 이게 정상 운전인가요? (블박)",
    "date": "12/9",
    "url": "https://m.bobaedream.co.kr/board/bbs_view/best/1053835/2/2"
   },
   {
-   "src": "보배드림",
-   "title": "사고차 중고 구매 고민, 조언 부탁드립니다",
+   "region": "미국",
+   "src": "Carscoops",
+   "title": "루시드 그래비티, 한 번 충전으로 1,002km 주행 기네스 기록",
    "date": "12/9",
-   "url": "https://m.bobaedream.co.kr/board/bbs_view/best/1053843/2/2"
+   "url": "https://www.carscoops.com/2338725/lucid-gravity-ev-range-guinness-record/"
   },
   {
+   "region": "일본",
+   "src": "Top Gear",
+   "title": "일본 올해의 차 2026, MPV가 차지",
+   "date": "12/7",
+   "url": "https://www.topgear.com/car-news/hybrid/well-done-japan-mpv-its-2026-car-year"
+  },
+  {
+   "region": "중국",
+   "src": "CnEVPost",
+   "title": "폭스바겐 경영진, 샤오펑 개발 플랫폼 유럽 도입 두고 이견",
+   "date": "12/9",
+   "url": "https://cnevpost.com/2026/12/09/vw-leaders-split-bringing-xpeng-architecture-europe/"
+  },
+  {
+   "region": "국내",
+   "src": "모터그래프",
+   "title": "8세대 렉서스 ES",
+   "date": "많이 본 뉴스",
+   "url": "https://www.motorgraph.com/news/articleView.html?idxno=45097"
+  },
+  {
+   "region": "유럽",
+   "src": "auto motor und sport",
+   "title": "샤오펑 P7, 2027년 유럽 출시",
+   "date": "12월",
+   "url": "https://www.auto-motor-und-sport.de/elektroauto/xpeng-p7-kommt-nach-europa-elektro-china-sportlimousine-startet-2027/"
+  },
+  {
+   "region": "미국",
+   "src": "Carscoops",
+   "title": "아우디 '베이비 R8' 첫 스파이샷 · 포르쉐 박스터와 형제차",
+   "date": "12/9",
+   "url": "https://www.carscoops.com/2340579/audi-baby-r8-first-spy-shots/"
+  },
+  {
+   "region": "국내",
    "src": "보배드림",
    "title": "신형 쏘나타 출고 23일 만에 경고등… \"BYD가 선녀로 보인다\"",
    "date": "12/2",
    "url": "https://m.bobaedream.co.kr/board/bbs_view/best/1052099/2/39"
-  },
-  {
-   "src": "보배드림",
-   "title": "일본차들도 중국 시장에서 퇴출 가속화",
-   "date": "12월",
-   "url": "https://m.bobaedream.co.kr/board/bbs_view/best/1053559/2/22"
-  },
-  {
-   "src": "보배드림",
-   "title": "뭐 수입차는 부식이 없어?",
-   "date": "12월",
-   "url": "https://m.bobaedream.co.kr/board/bbs_view/best/1053568/2/23"
-  },
-  {
-   "src": "Motor1",
-   "title": "양왕 U9 익스트림, 오늘(12/10) 그란투리스모7 등장",
-   "date": "12/10",
-   "url": "https://motor1.com/news/817768/byd-yangwang-u9-extreme-gt7/"
-  },
-  {
-   "src": "InsideEVs",
-   "title": "포드, 독일 쾰른 공장 차 생산 종료 · 익스플로러·카프리 전기차 단종",
-   "date": "12/1",
-   "url": "https://insideevs.com/news/817416/ford-capri-explorer-discontinued-germany/"
   }
  ]
 }
