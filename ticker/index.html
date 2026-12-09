@@ -22,6 +22,11 @@
   .empty{font-size:13px;color:#B8AEB2}
   .go{flex-shrink:0;display:inline-flex;align-items:center;gap:4px;height:100%;padding:0 14px;border:0;border-left:1px solid #4A4346;font-size:12px;font-weight:700;color:#2F2A2C;background:#03C75A;text-decoration:none}
   .go:hover{color:#fff}
+  .links{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}
+  .links .grp{font-size:11.5px;font-weight:700;color:#6B6466;margin:0 2px 0 6px}
+  .links .grp:first-child{margin-left:0}
+  .links a.l{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:13px;border:1px solid #E8E2E4;background:#fff;color:#2F2A2C;font-size:12px;text-decoration:none;white-space:nowrap}
+  .links a.l:hover{border-color:#B8255A;color:#B8255A}
 </style>
 </head>
 <body>
@@ -30,6 +35,7 @@
   <div class="viewport"><div class="track" id="track"><span class="empty">불러오는 중…</span></div></div>
   <a class="go" href="https://news.naver.com/breakingnews/section/103/239" target="_blank" rel="noopener" title="네이버 뉴스 자동차/시승기 섹션">네이버 자동차 ↗</a>
 </div>
+<div class="links"><span class="grp">국내</span><a class="l" href="https://news.naver.com/breakingnews/section/103/239" target="_blank" rel="noopener">네이버 자동차 뉴스</a><a class="l" href="https://m.bobaedream.co.kr/board/new_writing/best" target="_blank" rel="noopener">보배드림 베스트</a><a class="l" href="https://www.clien.net/service/board/cm_car" target="_blank" rel="noopener">클리앙 굴러간당</a><a class="l" href="https://www.motorgraph.com/" target="_blank" rel="noopener">모터그래프</a><span class="grp">해외</span><a class="l" href="https://www.motor1.com/news/" target="_blank" rel="noopener">Motor1</a><a class="l" href="https://www.carscoops.com/" target="_blank" rel="noopener">Carscoops</a><a class="l" href="https://www.topgear.com/car-news" target="_blank" rel="noopener">Top Gear</a><a class="l" href="https://www.auto-motor-und-sport.de/news/" target="_blank" rel="noopener">auto motor und sport</a><a class="l" href="https://cnevpost.com/" target="_blank" rel="noopener">CnEVPost</a><a class="l" href="https://carnewschina.com/" target="_blank" rel="noopener">CarNewsChina</a><span class="grp">트렌드</span><a class="l" href="https://trends.google.com/trending?geo=KR&category=1" target="_blank" rel="noopener">구글 트렌드 자동차</a><a class="l" href="https://datalab.naver.com/" target="_blank" rel="noopener">네이버 데이터랩</a><a class="l" href="https://trends.realize.com/trending-topics" target="_blank" rel="noopener">Realize Trends</a></div>
 <script>
 (async () => {
   const track = document.getElementById('track');
