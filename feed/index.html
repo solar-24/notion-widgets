@@ -33,14 +33,14 @@
 <script>
 (async () => {
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const R = { '국내': ['#FCE8EF', '#8A1E45'], '미국': ['#EEF1F6', '#3B4A63'], '유럽': ['#ECF3EE', '#2E5A3C'], '중국': ['#FBF0E4', '#7A4A12'] };
+  const R = { '국내': ['#FCE8EF', '#8A1E45'], '미국': ['#EEF1F6', '#3B4A63'], '유럽': ['#ECF3EE', '#2E5A3C'], '중국': ['#FBF0E4', '#7A4A12'], '일본': ['#F6EEF8', '#5E2F6E'] };
   const T = { '궁금증': ['#EEE9F8', '#4B3A7A'], '가려운 곳': ['#FBEBDD', '#7A3E0F'], '도움 정보': ['#E4F2EA', '#1F5A38'] };
   let d;
   try { d = await (await fetch('../data/feed.json?t=' + Date.now(), { cache: 'no-store' })).json(); }
   catch (e) { document.getElementById('foot').textContent = '피드를 불러오지 못했어요'; return; }
   const items = d.items || [];
   let filter = '전체';
-  const chips = ['전체', '국내', '미국', '유럽', '중국', '인사이트만'];
+  const chips = ['전체', '국내', '중국', '유럽', '일본', '미국', '인사이트만'];
   const draw = () => {
     document.getElementById('chips').innerHTML = chips.map(c => `<button class="chip ${c === filter ? 'on' : ''}" data-c="${c}">${c}</button>`).join('');
     const list = items.filter(it => filter === '전체' || (filter === '인사이트만' ? !!it.type : it.region === filter));
