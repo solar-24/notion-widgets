@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이슈 레이더</title>
+<style>
+  html,body{margin:0;height:100%;background:transparent;font-family:"Pretendard","Noto Sans KR",system-ui,sans-serif}
+  .bar{display:flex;align-items:center;gap:12px;height:42px;border-radius:10px;background:#2F2A2C;color:#fff;overflow:hidden;padding-left:14px}
+  .label{flex-shrink:0;font-size:12px;font-weight:700;color:#F7B6CB;white-space:nowrap}
+  .viewport{flex:1;min-width:0;overflow:hidden}
+  .track{display:flex;width:max-content;animation:roll var(--dur,40s) linear infinite}
+  .bar:hover .track{animation-play-state:paused}
+  @keyframes roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.track{animation:none}}
+  a{display:inline-flex;align-items:center;gap:8px;padding:0 22px;white-space:nowrap;color:#fff;font-size:13px;text-decoration:none;border-right:1px solid #4A4346}
+  a:hover{color:#F7B6CB}
+  .src{font-size:11.5px;padding:1px 7px;border-radius:5px;background:#F7B6CB;color:#2F2A2C}
+  .date{color:#B8AEB2;font-size:12px}
+  .empty{font-size:13px;color:#B8AEB2}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="label">이슈 레이더</span>
+  <div class="viewport"><div class="track" id="track"><span class="empty">불러오는 중…</span></div></div>
+</div>
+<script>
+(async () => {
+  const track = document.getElementById('track');
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  try {
+    const res = await fetch('../data/radar.json?t=' + Date.now(), { cache: 'no-store' });
+    const data = await res.json();
+    const items = (data.items || []).filter(i => i && i.title);
+    if (!items.length) { track.innerHTML = '<span class="empty">오늘 수집된 이슈가 없어요</span>'; return; }
+    const html = items.map(i => {
+      const href = /^https?:\/\//.test(i.url || '') ? esc(i.url) : '#';
+      return `<a href="${href}" target="_blank" rel="noopener"><span class="src">${esc(i.src || '')}</span>${esc(i.title)}<span class="date">${esc(i.date || '')}</span></a>`;
+    }).join('');
+    track.innerHTML = html + html;
+    track.style.setProperty('--dur', Math.max(20, items.length * 8) + 's');
+  } catch (e) {
+    track.innerHTML = '<span class="empty">이슈를 불러오지 못했어요</span>';
+  }
+})();
+</script>
+</body>
+</html>
