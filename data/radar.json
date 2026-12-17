@@ -1,117 +1,117 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "items": [
   {
    "region": "국내",
-   "src": "스타뉴스",
-   "title": "싼타페 3년 4개월 만의 부분변경 공개 · 242마력 차세대 하이브리드",
-   "date": "12/16",
-   "url": "https://www.starnewskorea.com/business-life/2026/12/16/2026121615010173142"
+   "src": "보배드림",
+   "title": "리콜 받은 벤츠 C200, 시동 중 화재… 회원 의견 요청",
+   "date": "12/17",
+   "url": "https://m.bobaedream.co.kr/board/bbs_view/best/1055974/2/1"
+  },
+  {
+   "region": "미국",
+   "src": "Motor1",
+   "title": "美 상원, 중국산 차량 금지법 통과 · 하원 표결 남아",
+   "date": "12/17",
+   "url": "https://www.motor1.com/news/819166/senate-chinese-vehicle-ban-house/"
+  },
+  {
+   "region": "유럽",
+   "src": "Autocar",
+   "title": "푸조, 805마력 랠리카 e-T16 양산 추진",
+   "date": "12/17",
+   "url": "https://www.autocar.co.uk/car-news/new-cars/peugeot-plans-make-805bhp-e-t16-production-reality"
+  },
+  {
+   "region": "중국",
+   "src": "CnEVPost",
+   "title": "BYD 덴자 Z, 뉘르 양산 전기차 최고 기록 탈환",
+   "date": "12/17",
+   "url": "https://cnevpost.com/2026/12/17/byd-reclaims-nurburgring-production-ev-lap-record-denza-z/"
+  },
+  {
+   "region": "국내",
+   "src": "더팩트",
+   "title": "제네시스 G80 하이브리드 출시 · 연비 14.1km/ℓ",
+   "date": "12/17",
+   "url": "https://n.news.naver.com/mnews/article/629/0000562942"
+  },
+  {
+   "region": "일본",
+   "src": "Car Watch",
+   "title": "미쓰비시 신형 파제로 일본 출시 · 수주 7천대 돌파",
+   "date": "12/17",
+   "url": "https://car.watch.impress.co.jp/docs/news/2165637.html"
   },
   {
    "region": "미국",
    "src": "Carscoops",
-   "title": "리시아, 숨은 딜러 마크업 조사에 220만 달러 환불",
-   "date": "12/16",
-   "url": "https://carscoops.com/2348595/lithia-refund-hidden-dealer-markups"
-  },
-  {
-   "region": "유럽",
-   "src": "Top Gear",
-   "title": "AMG, 전기 GLC에 671마력 고성능 버전 추가",
-   "date": "12/16",
-   "url": "https://www.topgear.com/car-news/electric/another-one-electric-mercedes-glc-has-been-beaten-amgs-671bhp-stick"
-  },
-  {
-   "region": "중국",
-   "src": "CnEVPost",
-   "title": "BYD 3세대 친 플러스 EV 출시 · 1만5천 달러 미만부터",
-   "date": "12/16",
-   "url": "https://cnevpost.com/2026/12/16/byd-launches-third-gen-qin-plus-ev-china/"
+   "title": "아우디, 스카우트 프레임 플랫폼으로 오프로드 SUV 만든다",
+   "date": "12/17",
+   "url": "https://www.carscoops.com/2349850/scout-motors-platform-audi/"
   },
   {
    "region": "국내",
-   "src": "뉴스웨이",
-   "title": "유럽서 열린 테슬라 FSD, 한국서도 달릴 수 있을까",
-   "date": "12/16",
-   "url": "https://www.newsway.co.kr/news/view?ud=2026121613334260741"
+   "src": "한겨레",
+   "title": "테슬라 모델Y, 올해 국내 판매 1위 가능성",
+   "date": "12/17",
+   "url": "https://n.news.naver.com/mnews/article/028/0002837414"
   },
   {
-   "region": "일본",
-   "src": "Car Watch",
-   "title": "닛산 룩스·미쓰비시 델리카 미니, 일본 안전성능 평가 4성",
+   "region": "유럽",
+   "src": "Autocar",
+   "title": "BMW 디자인 총괄 반 호이동크 퇴임",
    "date": "12/16",
-   "url": "https://car.watch.impress.co.jp/docs/news/2165345.html"
+   "url": "https://www.autocar.co.uk/car-news/new-cars/official-van-hooydonk-steps-down-bmw-group-design-boss"
   },
   {
    "region": "중국",
    "src": "CarNewsChina",
-   "title": "지리, 중국 공공도로 자율주행 테스트 시작 · L4 한 걸음",
-   "date": "12/16",
-   "url": "https://carnewschina.com/2026/12/16/geely-begins-autonomous-public-road-tests-in-china-one-step-closer-to-l4-self-driving/"
-  },
-  {
-   "region": "유럽",
-   "src": "Top Gear",
-   "title": "재규어, 클래식 E-타입용 '핸들링 키트' 출시",
-   "date": "12/16",
-   "url": "https://www.topgear.com/car-news/retro/sacrilege-or-saviour-jaguar-has-given-old-e-type-a-new-handling-kit"
+   "title": "중국산 BMW iX5 공개 · 145.8kWh 배터리에 921km",
+   "date": "12/17",
+   "url": "https://carnewschina.com/2026/12/17/china-made-bmw-ix5-revealed-145-8-kwh-battery-and-921-km-of-range/"
   },
   {
    "region": "국내",
    "src": "보배드림",
-   "title": "운전 중 흔히 보는 좌회전 유도선 침범",
-   "date": "12/16",
-   "url": "https://m.bobaedream.co.kr/board/bbs_view/best/1055496/2/1"
+   "title": "제네시스 주간주행등 황변 논란",
+   "date": "12/17",
+   "url": "https://m.bobaedream.co.kr/board/bbs_view/best/1055982/2/1"
   },
   {
    "region": "미국",
-   "src": "CarBuzz",
-   "title": "GM 경영진 개편 · 스털링 앤더슨 신임 사장",
-   "date": "12/16",
-   "url": "https://carbuzz.com/gm-new-president-vice-chair-december-2026/"
-  },
-  {
-   "region": "중국",
-   "src": "CnEVPost",
-   "title": "BYD, 티7 EU 판매금지 후 영국서 디펜더 디자인권에 맞불",
-   "date": "12/16",
-   "url": "https://cnevpost.com/2026/12/16/byd-challenges-land-rover-defender-design-rights-uk/"
-  },
-  {
-   "region": "유럽",
-   "src": "Top Gear",
-   "title": "BYD 5분 플래시 충전기, 영국 맨체스터에 첫 설치",
-   "date": "12/15",
-   "url": "https://www.topgear.com/car-news/electric/byds-first-five-minute-flash-chargers-are-being-rolled-out-manchester"
-  },
-  {
-   "region": "국내",
-   "src": "ZDNet Korea",
-   "title": "유럽 뚫은 테슬라 FSD… 현대차·기아 압박 커진다",
-   "date": "12/16",
-   "url": "https://zdnet.co.kr/view/?no=20261216114524"
+   "src": "Motor1",
+   "title": "마쓰다, 다카타 에어백 리콜 재개 · 14만2천대",
+   "date": "12/17",
+   "url": "https://www.motor1.com/news/819184/mazda-takata-recall-previously-repaired/"
   },
   {
    "region": "일본",
    "src": "Car Watch",
-   "title": "브리지스톤 달 탐사차 타이어, 2028년 착륙 목표 지상 실증",
-   "date": "12/16",
-   "url": "https://car.watch.impress.co.jp/docs/news/2165363.html"
+   "title": "렉서스 3열 전기 SUV 'TZ' 공개 · 1회 충전 707km",
+   "date": "12/17",
+   "url": "https://car.watch.impress.co.jp/docs/news/2165664.html"
+  },
+  {
+   "region": "유럽",
+   "src": "Motor1",
+   "title": "볼보, 겐트·청두 공장 지리에 넘기는 방안 협의",
+   "date": "12/17",
+   "url": "https://www.motor1.com/news/819175/volvo-geely-ghent-chengdu-plants/"
+  },
+  {
+   "region": "국내",
+   "src": "동아일보",
+   "title": "현대차·기아, 광주서 자율주행 실증차 200대 투입",
+   "date": "12/17",
+   "url": "https://n.news.naver.com/mnews/article/020/0003770589"
   },
   {
    "region": "중국",
    "src": "CnEVPost",
-   "title": "BYD, 5분 충전 덴자 Z9GT 호주 출시",
-   "date": "12/16",
-   "url": "https://cnevpost.com/2026/12/16/byd-brings-denza-z9gt-to-australia/"
-  },
-  {
-   "region": "유럽",
-   "src": "Top Gear",
-   "title": "초소형 전기 SUV '마이크로베르디' 공개",
-   "date": "12/15",
-   "url": "https://www.topgear.com/car-news/electric/adorable-new-microverdi-only-tiny-suv-you-really-need"
+   "title": "지커 009 그랜드 부분변경 출시 · 900V 플랫폼",
+   "date": "12/17",
+   "url": "https://cnevpost.com/2026/12/17/zeekr-launches-updated-009-grand-mpv/"
   }
  ]
 }
