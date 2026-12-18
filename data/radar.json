@@ -1,117 +1,117 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
   {
    "region": "국내",
-   "src": "보배드림",
-   "title": "리콜 받은 벤츠 C200, 시동 중 화재… 회원 의견 요청",
-   "date": "12/17",
-   "url": "https://m.bobaedream.co.kr/board/bbs_view/best/1055974/2/1"
+   "src": "뉴스1",
+   "title": "현대차 '더 뉴 싼타페' 계약 개시 · 3856만원부터",
+   "date": "12/18",
+   "url": "https://www.news1.kr/industry/auto-industry/6391113"
   },
   {
    "region": "미국",
-   "src": "Motor1",
-   "title": "美 상원, 중국산 차량 금지법 통과 · 하원 표결 남아",
+   "src": "Electrek",
+   "title": "테슬라 '로보택시 부상 0건' 주장, 웨이모 기준이면 2건",
    "date": "12/17",
-   "url": "https://www.motor1.com/news/819166/senate-chinese-vehicle-ban-house/"
+   "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/"
   },
   {
    "region": "유럽",
-   "src": "Autocar",
-   "title": "푸조, 805마력 랠리카 e-T16 양산 추진",
-   "date": "12/17",
-   "url": "https://www.autocar.co.uk/car-news/new-cars/peugeot-plans-make-805bhp-e-t16-production-reality"
+   "src": "Top Gear",
+   "title": "벤츠·BMW 명디자이너 폴 브라크 별세",
+   "date": "12/18",
+   "url": "https://www.topgear.com/car-news/retro/paul-bracq-who-designed-some-best-mercedes-and-bmw-models-has-died"
   },
   {
    "region": "중국",
    "src": "CnEVPost",
-   "title": "BYD 덴자 Z, 뉘르 양산 전기차 최고 기록 탈환",
-   "date": "12/17",
-   "url": "https://cnevpost.com/2026/12/17/byd-reclaims-nurburgring-production-ev-lap-record-denza-z/"
+   "title": "中 12월 신에너지차 소매 124만대 전망 · 12개월 연속 감소",
+   "date": "12/18",
+   "url": "https://cnevpost.com/2026/12/18/cpca-forecasts-china-dec-nev-retail-1-24-million/"
   },
   {
    "region": "국내",
-   "src": "더팩트",
-   "title": "제네시스 G80 하이브리드 출시 · 연비 14.1km/ℓ",
-   "date": "12/17",
-   "url": "https://n.news.naver.com/mnews/article/629/0000562942"
+   "src": "보배드림",
+   "title": "\"국토부 FSD 검증, 어처구니없다\" 약사 회원 글",
+   "date": "12/18",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056347&vdate="
   },
   {
    "region": "일본",
    "src": "Car Watch",
-   "title": "미쓰비시 신형 파제로 일본 출시 · 수주 7천대 돌파",
-   "date": "12/17",
-   "url": "https://car.watch.impress.co.jp/docs/news/2165637.html"
+   "title": "미쓰오카, 도쿄오토살롱 2027서 신형 프로토타입 공개",
+   "date": "12/18",
+   "url": "https://car.watch.impress.co.jp/docs/news/2165951.html"
   },
   {
    "region": "미국",
    "src": "Carscoops",
-   "title": "아우디, 스카우트 프레임 플랫폼으로 오프로드 SUV 만든다",
-   "date": "12/17",
-   "url": "https://www.carscoops.com/2349850/scout-motors-platform-audi/"
+   "title": "현대차, 고객 레이싱용 '프로젝트 N GT' 티저",
+   "date": "12/18",
+   "url": "https://www.carscoops.com/2350312/hyundai-project-n-gt-teaser/"
   },
   {
    "region": "국내",
-   "src": "한겨레",
-   "title": "테슬라 모델Y, 올해 국내 판매 1위 가능성",
-   "date": "12/17",
-   "url": "https://n.news.naver.com/mnews/article/028/0002837414"
+   "src": "오토트리뷴",
+   "title": "뷰익 엘렉트라 E7 시승기 공개 · 4360만원부터",
+   "date": "12/18",
+   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48360"
   },
   {
    "region": "유럽",
-   "src": "Autocar",
-   "title": "BMW 디자인 총괄 반 호이동크 퇴임",
-   "date": "12/16",
-   "url": "https://www.autocar.co.uk/car-news/new-cars/official-van-hooydonk-steps-down-bmw-group-design-boss"
+   "src": "Carscoops",
+   "title": "르노 신형 트윙고, 유로NCAP 별 2개 · 르노 \"안전하다\"",
+   "date": "12/18",
+   "url": "https://www.carscoops.com/2351094/renault-twingo-2-star-euro-ncap/"
   },
   {
    "region": "중국",
    "src": "CarNewsChina",
-   "title": "중국산 BMW iX5 공개 · 145.8kWh 배터리에 921km",
-   "date": "12/17",
-   "url": "https://carnewschina.com/2026/12/17/china-made-bmw-ix5-revealed-145-8-kwh-battery-and-921-km-of-range/"
+   "title": "2027 샤오미 SU7 울트라, 1526마력에 주행거리 475km",
+   "date": "12/18",
+   "url": "https://carnewschina.com/2026/12/18/2027-xiaomi-su7-ultra-trades-range-for-speed-only-gets-475km-range-from-94-kwh-catl-battery/"
   },
   {
    "region": "국내",
-   "src": "보배드림",
-   "title": "제네시스 주간주행등 황변 논란",
-   "date": "12/17",
-   "url": "https://m.bobaedream.co.kr/board/bbs_view/best/1055982/2/1"
+   "src": "오토트리뷴",
+   "title": "폭스바겐 투아렉 2729만원 할인 · 수입차 최대폭",
+   "date": "12/18",
+   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48316"
   },
   {
    "region": "미국",
-   "src": "Motor1",
-   "title": "마쓰다, 다카타 에어백 리콜 재개 · 14만2천대",
-   "date": "12/17",
-   "url": "https://www.motor1.com/news/819184/mazda-takata-recall-previously-repaired/"
+   "src": "Electrek",
+   "title": "리비안 R2, 2027년 중반 캐나다 출시 · 가격 미정",
+   "date": "12/18",
+   "url": "https://electrek.co/2026/12/18/rivian-r2-canada-mid-2027-price-tariff/"
   },
   {
    "region": "일본",
    "src": "Car Watch",
-   "title": "렉서스 3열 전기 SUV 'TZ' 공개 · 1회 충전 707km",
+   "title": "하코네 에키덴에 센추리 SUV 수소차·렉서스 TZ 투입",
    "date": "12/17",
-   "url": "https://car.watch.impress.co.jp/docs/news/2165664.html"
+   "url": "https://car.watch.impress.co.jp/docs/news/2165834.html"
   },
   {
    "region": "유럽",
-   "src": "Motor1",
-   "title": "볼보, 겐트·청두 공장 지리에 넘기는 방안 협의",
-   "date": "12/17",
-   "url": "https://www.motor1.com/news/819175/volvo-geely-ghent-chengdu-plants/"
-  },
-  {
-   "region": "국내",
-   "src": "동아일보",
-   "title": "현대차·기아, 광주서 자율주행 실증차 200대 투입",
-   "date": "12/17",
-   "url": "https://n.news.naver.com/mnews/article/020/0003770589"
+   "src": "Top Gear",
+   "title": "500마력 E46 BMW M3 GTR 레스토모드 10대 한정",
+   "date": "12/18",
+   "url": "https://www.topgear.com/car-news/retro/a-british-company-prepping-a-500bhp-road-legal-e46-bmw-m3-gtr-restomod"
   },
   {
    "region": "중국",
-   "src": "CnEVPost",
-   "title": "지커 009 그랜드 부분변경 출시 · 900V 플랫폼",
-   "date": "12/17",
-   "url": "https://cnevpost.com/2026/12/17/zeekr-launches-updated-009-grand-mpv/"
+   "src": "CarNewsChina",
+   "title": "지리, 볼보 겐트 공장 지분 75% 인수 · EU 관세 우회",
+   "date": "12/18",
+   "url": "https://carnewschina.com/2026/12/18/geely-takes-75-of-volvos-belgian-plant-to-get-around-europes-china-ev-duties/"
+  },
+  {
+   "region": "국내",
+   "src": "오토트리뷴",
+   "title": "[기자수첩] KGM 렉스턴 PHEV 전환, 또 실패한다",
+   "date": "12/19",
+   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48337"
   }
  ]
 }
