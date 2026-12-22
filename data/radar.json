@@ -1,117 +1,124 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
   {
    "region": "국내",
-   "src": "보배드림",
-   "title": "카니발 불법 등화장치 신고 글 베스트",
-   "date": "12/21",
-   "url": "https://www3.bobaedream.co.kr/view?code=best&No=1057069&vdate="
+   "src": "오토트리뷴",
+   "title": "기아 PV5 하이루프 · 짐칸 745L↑, 주행거리 37km↓",
+   "date": "12/23",
+   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48434"
   },
   {
    "region": "미국",
    "src": "Electrek",
-   "title": "테슬라 사이버캡 첫 구매자, 영업용 금지에 '난감'",
-   "date": "12/21",
-   "url": "https://electrek.co/2026/12/21/tesla-first-cybercab-buyer-commercial-use-ban/"
+   "title": "리비안 R2, 경찰 SUV로 변신 · 첫 美 경찰서 확보",
+   "date": "12/22",
+   "url": "https://electrek.co/2026/12/22/rivian-r2-police-suv-hedfleet-r2pd"
   },
   {
    "region": "중국",
    "src": "CnEVPost",
-   "title": "BYD 덴자 Z, 뉘르 EV 기록 뒤 12/29 출시",
-   "date": "12/21",
-   "url": "https://cnevpost.com/2026/12/21/byd-denza-z-to-launch-dec-29/"
+   "title": "샤오펑, 로보택시 일반 공개 · 광저우부터",
+   "date": "12/22",
+   "url": "https://cnevpost.com/2026/12/22/xpeng-opens-robotaxi-service-to-public/"
   },
   {
    "region": "국내",
-   "src": "오토트리뷴",
-   "title": "기아 셀토스 풀옵션 4390만원 · 스포티지보다 비싸",
-   "date": "12/21",
-   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48416"
+   "src": "뉴스와",
+   "title": "KGM 렉스턴 PHEV, 전기로 141km · 가격 23일 공개",
+   "date": "12/22",
+   "url": "https://www.news-wa.com/article/automobiles/new-car/2026/12/22/20261222500068"
   },
   {
    "region": "유럽",
-   "src": "autoevolution",
-   "title": "코닉세그 '라그나로크' 공개 · 뉴욕 간다",
-   "date": "12/21",
-   "url": "https://www.autoevolution.com/news/koenigsegg-finally-unveils-the-ragnarok-and-its-heading-to-new-york-280187.html"
+   "src": "Carscoops",
+   "title": "애스턴마틴 다카르 랠리카 '드레드노트' · 트윈터보 V6",
+   "date": "12/22",
+   "url": "https://www.carscoops.com/2354067/aston-martin-dreadnought-dakar/"
   },
   {
    "region": "일본",
    "src": "Car Watch",
-   "title": "스즈키 '스페이시아 베이스' 풀체인지 · 터보·MHEV",
-   "date": "12/21",
-   "url": "https://car.watch.impress.co.jp/docs/news/2165107.html"
+   "title": "혼다 'HRC 시빅 타입R' 도쿄오토살롱서 첫 공개",
+   "date": "12/22",
+   "url": "https://car.watch.impress.co.jp/docs/news/2166825.html"
   },
   {
    "region": "국내",
-   "src": "오토트리뷴",
-   "title": "기아, CES 2027서 PBV 콘셉트카 4종 공개",
-   "date": "12/21",
-   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48406"
+   "src": "뉴스와",
+   "title": "신형 싼타페, 20만원 인상인데 견적은 250만원 차이",
+   "date": "12/22",
+   "url": "https://www.news-wa.com/article/automobiles/new-car/2026/12/22/20261222500004"
   },
   {
    "region": "미국",
    "src": "Carscoops",
-   "title": "가짜 신분으로 AMG GT53 등 68만 달러 사기",
-   "date": "12/21",
-   "url": "https://www.carscoops.com/2353240/fake-identities-mercedes-amg-gt53-684000-fraud-scheme/"
+   "title": "스바루, 첫 '윌더니스' 전기차 티저",
+   "date": "12/22",
+   "url": "https://www.carscoops.com/2354160/subaru-wilderness-ev-teaser/"
   },
   {
    "region": "중국",
-   "src": "CarNewsChina",
-   "title": "BYD, 레이싱 불스 인수 등 F1 진출 추진",
-   "date": "12/21",
-   "url": "https://carnewschina.com/2026/12/21/byd-to-enter-f1-by-acquiring-racing-bulls-or-teaming-up-with-williams/"
+   "src": "CnEVPost",
+   "title": "지커, 2027 한국 신차 3종 계획 · 7GT·9X·8X",
+   "date": "12/22",
+   "url": "https://cnevpost.com/2026/12/22/zeekr-2027-south-korea-product-plan/"
   },
   {
    "region": "국내",
    "src": "오토트리뷴",
-   "title": "기아 쏘렌토 연말 440만원 할인 견적",
-   "date": "12/21",
-   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48414"
+   "title": "\"반도체 뺏겨 차값 오를 판\" 2027 車시장 10대 변수",
+   "date": "12/23",
+   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48429"
   },
   {
    "region": "유럽",
-   "src": "autoevolution",
-   "title": "차세대 오펠 코르사 G, 공개 전 CGI 렌더",
-   "date": "12/21",
-   "url": "https://www.autoevolution.com/news/all-new-2028-opel-corsa-g-supermini-shines-brightly-in-cgi-way-ahead-of-the-official-presentation-280188.html"
+   "src": "Carscoops",
+   "title": "전기 BMW M3, 서킷서 M4 GT4보다 빨랐다",
+   "date": "12/22",
+   "url": "https://www.carscoops.com/2354084/bmw-m3-electric-vs-m4-gt4-test/"
   },
   {
-   "region": "일본",
-   "src": "Carscoops",
-   "title": "마쓰다 CX-5 어드벤처·트레킹 콘셉트 공개",
-   "date": "12/21",
-   "url": "https://www.carscoops.com/2352803/mazda-cx-5-adventure-trekking-concepts/"
+   "region": "미국",
+   "src": "Electrek",
+   "title": "2026 전기차 결산 · '미국만 손 놓은 해'",
+   "date": "12/22",
+   "url": "https://electrek.co/2026/12/22/2026-ev-year-us-gave-up/"
+  },
+  {
+   "region": "국내",
+   "src": "오토트리뷴",
+   "title": "\"판매량 박살\" 국산 전기차 외면하는 진짜 이유",
+   "date": "12/22",
+   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48430"
   },
   {
    "region": "중국",
    "src": "CarNewsChina",
-   "title": "中 전기차 배터리 민원 60% 급증 · 보증 분쟁",
-   "date": "12/21",
-   "url": "https://carnewschina.com/2026/12/21/china-ev-battery-complaints-jump-60-percent-warranty-disputes-2026/"
-  },
-  {
-   "region": "국내",
-   "src": "글로벌이코노믹",
-   "title": "미·유럽 중국차 차단, 2027 시장 재편 예고",
-   "date": "12/21",
-   "url": "https://g-enews.com/article/World/2026/12/2026122106185431872bd56fbc3c_1"
-  },
-  {
-   "region": "유럽",
-   "src": "autoevolution",
-   "title": "르노 세닉 E-Tech, 풍력 전기만으로 영국 종단",
-   "date": "12/21",
-   "url": "https://www.autoevolution.com/news/renault-scenic-e-tech-electric-drives-the-length-of-great-britain-on-wind-generated-power-alone-280202.html"
+   "title": "다윈 위안항 Y6, 열선 핸들도 유료 구독",
+   "date": "12/22",
+   "url": "https://carnewschina.com/2026/12/22/yuanhang-y6-electric-sedan-from-dayun-requires-a-paid-subscription-for-a-heated-steering-wheel-in-china/"
   },
   {
    "region": "일본",
    "src": "Car Watch",
-   "title": "주간 조회 1위는 닛산 신형 '스카이라인'",
-   "date": "12/21",
-   "url": "https://car.watch.impress.co.jp/docs/rank/2166439.html"
+   "title": "다이하츠, 경차용 'e-SMART 하이브리드' 내년 봄 탑재",
+   "date": "12/22",
+   "url": "https://car.watch.impress.co.jp/docs/news/2166782.html"
+  },
+  {
+   "region": "유럽",
+   "src": "Top Gear",
+   "title": "젠슨 '인터셉터 GTX', 英 전설 이름 되살릴까",
+   "date": "12/22",
+   "url": "https://www.topgear.com/car-news/retro/can-new-jensen-interceptor-gtx-revive-coolest-ever-british-car-name"
+  },
+  {
+   "region": "국내",
+   "src": "오토트리뷴",
+   "title": "BMW X5 중고, 무사고 4만km대 '4천만원대' 진입",
+   "date": "12/22",
+   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48431"
   }
  ]
 }
