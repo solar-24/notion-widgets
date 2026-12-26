@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
+  {
+   "region": "국내",
+   "src": "오토트리뷴",
+   "title": "기아, 내년 PV7 출격 예고 · PV5 누적 7만 대",
+   "date": "12/26",
+   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48468"
+  },
+  {
+   "region": "중국",
+   "src": "CnEVPost",
+   "title": "니오 파이어플라이 11만 대 인도 · 10만 대 후 29일 만",
+   "date": "12/26",
+   "url": "https://cnevpost.com/2026/12/26/nio-firefly-110000th-delivery/"
+  },
+  {
+   "region": "미국",
+   "src": "Carscoops",
+   "title": "호주 ANCAP, KGM 무쏘 EV 등 3종에 별 0개",
+   "date": "12/26",
+   "url": "https://www.carscoops.com/2351448/zero-star-ancap-crash-test-ratings/"
+  },
+  {
+   "region": "일본",
+   "src": "Car Watch",
+   "title": "테인, 오토살롱 2027서 신형 댐퍼 공개 · 시빅 타입R 장착",
+   "date": "12/26",
+   "url": "https://car.watch.impress.co.jp/docs/news/2168288.html"
+  },
   {
    "region": "국내",
    "src": "오토트리뷴",
@@ -11,30 +39,51 @@
   {
    "region": "중국",
    "src": "CnEVPost",
-   "title": "BYD, 27일 차량 지능화 행사 · 도심 주행 업그레이드 예고",
-   "date": "12/25",
-   "url": "https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/"
+   "title": "BYD 고속도로 플래시 충전소 3,000곳 · 내년 3,000곳 추가",
+   "date": "12/26",
+   "url": "https://cnevpost.com/2026/12/26/byd-opens-3000th-highway-flash-charging-station-china/"
   },
   {
    "region": "미국",
-   "src": "Carscoops",
-   "title": "혼다 HRC 시빅 타입R 양산 확정 · 1월 공개",
-   "date": "12/24",
-   "url": "https://www.carscoops.com/2356091/honda-civic-type-r-hrc-production/"
-  },
-  {
-   "region": "일본",
-   "src": "Car Watch",
-   "title": "토요타 셀리카 WRC 참전차, 오토살롱서 세계 첫 공개",
-   "date": "12/24",
-   "url": "https://car.watch.impress.co.jp/docs/news/2167695.html"
+   "src": "autoevolution",
+   "title": "현대 팰리세이드 '블랙 잉크' 와이드바디 공식 렌더링",
+   "date": "12/26",
+   "url": "https://www.autoevolution.com/news/official-renderings-of-the-2027-palisade-black-ink-make-the-hyundai-suv-a-slammed-widebody-monster-280360.html"
   },
   {
    "region": "국내",
    "src": "오토트리뷴",
-   "title": "기아, 美 판매서 현대차 제쳤다 · 154대 차",
-   "date": "12/24",
-   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48476"
+   "title": "미국 딜러들의 장기 재고차 처분 비밀",
+   "date": "12/26",
+   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48436"
+  },
+  {
+   "region": "중국",
+   "src": "CarNewsChina",
+   "title": "덴자 N8, 출시 44일 만에 1만 대 생산",
+   "date": "12/26",
+   "url": "https://carnewschina.com/2026/12/26/byd-denza-n8-10000-production-units-44-days-china-launch/"
+  },
+  {
+   "region": "미국",
+   "src": "autoevolution",
+   "title": "단종 2년 지난 쉐보레 말리부, 아직 12대 재고",
+   "date": "12/26",
+   "url": "https://www.autoevolution.com/news/chevrolet-ended-the-production-of-the-malibu-two-years-ago-still-has-12-cars-to-sell-280418.html"
+  },
+  {
+   "region": "일본",
+   "src": "Car Watch",
+   "title": "무겐, 시빅 타입R·슈퍼원 콘셉트 오토살롱 출품",
+   "date": "12/25",
+   "url": "https://car.watch.impress.co.jp/docs/news/2168133.html"
+  },
+  {
+   "region": "국내",
+   "src": "오토트리뷴",
+   "title": "기아 카니발 12월 최대 440만 원 할인",
+   "date": "12/25",
+   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48418"
   },
   {
    "region": "유럽",
@@ -46,30 +95,16 @@
   {
    "region": "중국",
    "src": "CnEVPost",
-   "title": "BYD 팡청바오 누적 70만 대 돌파 · 올해 판매 2배",
+   "title": "BYD, 27일 차량 지능화 행사 · 도심 주행 업그레이드 예고",
    "date": "12/25",
-   "url": "https://cnevpost.com/2026/12/25/byd-fang-cheng-bao-surpasses-700000-cumulative-sales/"
+   "url": "https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/"
   },
   {
-   "region": "국내",
-   "src": "오토트리뷴",
-   "title": "같은 투싼, 한국선 1위 · 미국선 38% 급감",
-   "date": "12/24",
-   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48477"
-  },
-  {
-   "region": "미국",
-   "src": "autoevolution",
-   "title": "라우시, F-150용 슈퍼차저 키트 · 725마력",
+   "region": "일본",
+   "src": "Car Watch",
+   "title": "HKS, 신형 프렐류드용 보디킷 TYPE-T 추가",
    "date": "12/25",
-   "url": "https://www.autoevolution.com/news/2027-ford-f-150-gains-a-brand-new-supercharger-kit-from-roush-performance-gives-725-hp-for-9750-280090.html"
-  },
-  {
-   "region": "국내",
-   "src": "오토트리뷴",
-   "title": "현대 팰리세이드 부분변경 예상도 등장",
-   "date": "12/24",
-   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48472"
+   "url": "https://car.watch.impress.co.jp/docs/news/2168129.html"
   },
   {
    "region": "유럽",
@@ -77,48 +112,6 @@
    "title": "코닉세그 새디어스 스피어 첫 시승 · 가장 트랙 지향",
    "date": "12/25",
    "url": "https://www.topgear.com/car-reviews/koenigsegg/sadairs-spear/first-drive"
-  },
-  {
-   "region": "일본",
-   "src": "Car Watch",
-   "title": "EMTA, 오토살롱 2027서 경EV 세계 첫 공개 예고",
-   "date": "12/25",
-   "url": "https://car.watch.impress.co.jp/docs/news/2167997.html"
-  },
-  {
-   "region": "국내",
-   "src": "오토트리뷴",
-   "title": "체리 아이카 03T 파손 사진 진위 논란",
-   "date": "12/24",
-   "url": "https://www.autotribune.co.kr/news/articleView.html?idxno=48471"
-  },
-  {
-   "region": "중국",
-   "src": "CnEVPost",
-   "title": "폭스바겐, 중국 개발 전기차 첫 수출 · ID. ERA 9X 베트남행",
-   "date": "12/25",
-   "url": "https://cnevpost.com/2026/12/25/vw-exports-china-developed-id-era-9x-vietnam/"
-  },
-  {
-   "region": "미국",
-   "src": "Carscoops",
-   "title": "닛산 학생들, 370Z+아리야로 '실비아' 제작",
-   "date": "12/24",
-   "url": "https://www.carscoops.com/2356113/nissan-students-build-silvia-from-370z-ariya/"
-  },
-  {
-   "region": "국내",
-   "src": "오토뷰",
-   "title": "벤츠·BMW·테슬라 도심 주행보조 경쟁 본격화",
-   "date": "12/24",
-   "url": "https://www.autoview.co.kr/ko-kr/articles/103336"
-  },
-  {
-   "region": "유럽",
-   "src": "Top Gear",
-   "title": "프랭크 스티븐슨, 부가티 데스트리에 디자인 평가",
-   "date": "12/24",
-   "url": "https://www.topgear.com/car-news/opinion/hot-or-not-frank-stephenson-passes-judgement-bugatti-destrier"
   }
  ]
 }
