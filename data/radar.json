@@ -1,117 +1,117 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
   {
    "region": "국내",
-   "src": "세계일보",
-   "title": "中 공세 맞서 현대차·기아, SUV 신모델 출격",
-   "date": "12/28",
-   "url": "https://www.segye.com/newsView/20261227509093"
+   "src": "뉴스와",
+   "title": "기아, 전기차 3종 앞세워 현대차 승용 판매 추월",
+   "date": "12/29",
+   "url": "https://www.news-wa.com/article/automobiles/2026/12/29/20261229500050"
   },
   {
    "region": "중국",
-   "src": "CarNewsChina",
-   "title": "립모터 연판매 100만 대 돌파 · 2027년 140만 대 목표",
-   "date": "12/28",
-   "url": "https://carnewschina.com/2026/12/28/leapmotor-hits-1-million-annual-sales-targets-1-4-million-in-2027/"
+   "src": "CnEVPost",
+   "title": "중국, 2027년 NEV 구매보조금 확대 · 가솔린차는 제외",
+   "date": "12/29",
+   "url": "https://cnevpost.com/2026/12/29/china-steps-up-nev-purchase-subsidies-for-2027/"
   },
   {
    "region": "미국",
    "src": "Carscoops",
-   "title": "포드 이스케이프·브롱코 스포트, 주행 중 배기가스 실내 유입 리콜",
-   "date": "12/28",
-   "url": "https://www.carscoops.com/2358104/deadly-gases-ford-escape-bronco-sport-recall/"
+   "title": "테슬라 사이버캡 첫 개인 고객 인도 · 운전대 없는 2인승",
+   "date": "12/29",
+   "url": "https://www.carscoops.com/2358565/first-tesla-cybercab-delivery/"
   },
   {
    "region": "유럽",
    "src": "autoevolution",
-   "title": "2028 BMW 알피나 XB7 · 위장막 벗긴 예상도",
-   "date": "12/28",
-   "url": "https://www.autoevolution.com/news/2028-bmw-alpina-xb7-gets-rid-of-the-dizzying-camouflage-in-fresh-renderings-based-on-latest-spies-280464.html"
+   "title": "VW ID.EVERY1 양산형 이름은 'ID.업' · 2만 유로대",
+   "date": "12/29",
+   "url": "https://autoevolution.com/news/production-version-vw-id-every1-is-now-the-id-up-because-vw-car-names-weren-t-confusing-enough-280547.html"
   },
   {
    "region": "국내",
-   "src": "뉴스와",
-   "title": "승용은 기아 1위, 트럭·버스 더하면 현대차 1위",
-   "date": "12/28",
-   "url": "https://www.news-wa.com/article/automobiles/2026/12/28/20261228500073"
+   "src": "주간한국",
+   "title": "[아듀 2026] 테슬라·BYD 판매 돌풍, 현대차 위기론",
+   "date": "12/29",
+   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200381"
   },
   {
    "region": "일본",
-   "src": "Car Watch",
-   "title": "블리츠, 'MF고스트 86' 등 데모카 5대 도쿄오토살롱 출전",
-   "date": "12/28",
-   "url": "https://car.watch.impress.co.jp/docs/news/2168598.html"
+   "src": "Carscoops",
+   "title": "JAOS, 파제로·패트롤·랜드크루저 커스텀카 도쿄오토살롱 예고",
+   "date": "12/29",
+   "url": "https://www.carscoops.com/2359338/custom-pajero-patrol-land-cruiser-gx-tokyo/"
   },
   {
    "region": "중국",
-   "src": "CarNewsChina",
-   "title": "폭스바겐 CC·보라, 중국 생산 종료",
-   "date": "12/28",
-   "url": "https://carnewschina.com/2026/12/28/volkswagen-cc-bora-discontinued-china/"
+   "src": "CnEVPost",
+   "title": "덴자 Z 중국 출시 · 뉘르 EV 기록차, 사전가보다 대폭 인하",
+   "date": "12/29",
+   "url": "https://cnevpost.com/2026/12/29/byd-denza-z-hits-chinese-market/"
   },
   {
    "region": "미국",
-   "src": "Carscoops",
-   "title": "토요타 셀리카 WRC 랠리카, 내달 공개",
-   "date": "12/28",
-   "url": "https://www.carscoops.com/2357868/toyota-celica-wrc-tokyo-auto-salon/"
+   "src": "autoevolution",
+   "title": "미국 마지막 2만 달러 미만 신차 닛산 버사, 재고 40대",
+   "date": "12/29",
+   "url": "https://autoevolution.com/news/only-40-left-americas-last-sub-20000-new-car-is-about-to-sell-out-280562.html"
   },
   {
    "region": "국내",
-   "src": "서울신문",
-   "title": "현대차 '아트리아 AI', 엔비디아와 비교 검증",
-   "date": "12/28",
-   "url": "https://www.seoul.co.kr/news/economy/car/2026/12/28/20261228500244"
+   "src": "매일일보",
+   "title": "현대차그룹, 내년 신차·SDV·로봇 사업화 시험대",
+   "date": "12/29",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2036312"
   },
   {
    "region": "유럽",
    "src": "Top Gear",
-   "title": "칼럼 · 약속받은 자동차의 미래는 어디로 갔나",
-   "date": "12/28",
-   "url": "https://www.topgear.com/car-news/opinion/opinion-wheres-automotive-future-we-were-promised"
+   "title": "푸조 RCZ 콘셉트, 호평과 혹평 엇갈려",
+   "date": "12/29",
+   "url": "https://topgear.com/car-news/opinion/stylish-peugeot-rcz-concept-a-hit-or-a-miss"
   },
   {
    "region": "중국",
    "src": "CarNewsChina",
-   "title": "상하이 BMW 딜러 폐업 · 고객 100명 보증·계약금 표류",
-   "date": "12/28",
-   "url": "https://carnewschina.com/2026/12/28/nearly-100-bmw-owners-face-warranty-and-deposit-limbo-as-shanghai-dealer-closes/"
+   "title": "BYD \"초청하면 미국 생산\" · 중국차 2042년까지 금지 법안",
+   "date": "12/29",
+   "url": "https://carnewschina.com/2026/12/29/byd-offers-to-build-cars-in-america-as-ban-to-2042-awaits-trumps-signature/"
   },
   {
    "region": "국내",
-   "src": "글로벌이코노믹",
-   "title": "현대차 5%대 급락 · 기아도 동반 하락",
-   "date": "12/28",
-   "url": "https://www.g-enews.com/article/Economy/2026/12/2026122809360449544093b5d4e_1"
+   "src": "머니투데이",
+   "title": "수입차 다 테슬라? BMW·볼보·토요타도 선방",
+   "date": "12/29",
+   "url": "https://supple.kr/news/cmy7swa4673uxz2y943gmxvkq"
   },
   {
    "region": "미국",
-   "src": "autoevolution",
-   "title": "쉐보레 전기 SUV 하나, 2세대 없이 단종 가능성",
-   "date": "12/28",
-   "url": "https://www.autoevolution.com/news/one-chevy-electric-suv-might-not-survive-to-see-a-second-generation-280470.html"
+   "src": "Carscoops",
+   "title": "GM 특허, 차량 탈취범을 경찰서로 데려가는 AI 시스템",
+   "date": "12/29",
+   "url": "https://www.carscoops.com/2359448/gm-carjackers-driven-police-station/"
   },
   {
    "region": "일본",
    "src": "Car Watch",
-   "title": "SPK, 야리스 4WD 차고 올리는 스프링 '멀티로드'",
-   "date": "12/28",
-   "url": "https://car.watch.impress.co.jp/docs/news/2168559.html"
+   "title": "신형 엘그란드 500km 장거리 시승 · 프로파일럿 2.0",
+   "date": "12/29",
+   "url": "https://car.watch.impress.co.jp/docs/news/impression/2168414.html"
   },
   {
-   "region": "유럽",
+   "region": "미국",
    "src": "autoevolution",
-   "title": "슈마허가 사고 낸 부가티 EB110 SS, 850만 달러 이상",
-   "date": "12/28",
-   "url": "https://www.autoevolution.com/news/1994-bugatti-eb110-super-sport-crashed-by-michael-schumacher-is-worth-over-85-million-280486.html"
+   "title": "테슬라 FSD V15.2 확대 배포 · 그록 음성 제어 추가",
+   "date": "12/29",
+   "url": "https://www.autoevolution.com/news/tesla-fsd-v152-rolls-out-wide-with-tap-to-go-and-grok-voice-control-more-refinement-promised-280563.html"
   },
   {
    "region": "국내",
-   "src": "파이낸셜뉴스",
-   "title": "현대차·기아 내년 주가 키워드는 SDV·로봇",
-   "date": "12/28",
-   "url": "https://www.fnnews.com/news/202612280834164310"
+   "src": "한국경제",
+   "title": "바뀐 교통법, 차가 교차로 앞에서 알려준다",
+   "date": "12/29",
+   "url": "https://www.hankyung.com/article/2026122976611"
   }
  ]
 }
