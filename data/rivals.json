@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-29 16:03",
+ "updated": "2026-12-30 02:13",
  "note": "시간당 조회수 ÷ 10,000 (시간당 1만 회 = 100%) · 수집 시점 기준",
  "channels": [
   {
    "name": "김한용의 MOCAR",
    "channel_id": "UCd5CdYxogKBwvv1xyuxhvZA",
-   "title": "카니발 한 달 타고 FSD되는 테슬라 모델3로 교체?",
-   "url": "https://www.youtube.com/watch?v=bFbkTE-xcNI",
-   "published": "2026-12-28T23:02:56+00:00",
-   "views": 37658,
+   "title": "1년 반 만에 또 이사?! 모카가 강남을 떠나 과천으로 간 이유 | VLOG",
+   "url": "https://www.youtube.com/watch?v=O2bKvefSEAQ",
+   "published": "2026-12-29T07:05:31+00:00",
+   "views": 158090,
    "summary": "",
    "spark": [
-    97717,
-    251744,
-    396855,
-    361533,
-    609778,
-    133728,
-    529167,
-    37658
+    252584,
+    405134,
+    366735,
+    625163,
+    143208,
+    564599,
+    53796,
+    158090
    ]
   },
   {
@@ -27,91 +27,92 @@
    "title": "2026년 '제로백' 54개.. '측정불가'도 있었네!! // 미디어오토, 아카이브, 급가속, 제로백, 시속100키로",
    "url": "https://www.youtube.com/watch?v=mtzJRfheEYU",
    "published": "2026-12-28T22:00:08+00:00",
-   "views": 356,
+   "views": 29734,
    "summary": "",
    "spark": [
-    125497,
-    154704,
-    683006,
-    258058,
-    481139,
-    119848,
-    198054,
-    356
+    125641,
+    155683,
+    686532,
+    262480,
+    494130,
+    121064,
+    209982,
+    29734
    ]
   },
   {
    "name": "우파푸른하늘",
    "channel_id": "UCFUpTxU3nlGed-suY-FjjxA",
-   "title": "\"GV80 급인줄 알았는데....충격\" 1381마력 지커 8X 슈퍼 하이브리드 시승기!!",
-   "url": "https://www.youtube.com/watch?v=TUAr45dJAYU",
-   "published": "2026-12-28T03:00:13+00:00",
-   "views": 110110,
-   "summary": "1381마력 지커 8X 하이브리드 시승",
+   "title": "\"중국차 누가사냐\" 조롱만 당하던 BYD의 충격적인 국내 판매량...이거 실화인가요?",
+   "url": "https://www.youtube.com/watch?v=b991sBbv9D0",
+   "published": "2026-12-29T03:01:22+00:00",
+   "views": 67525,
+   "summary": "",
    "spark": [
-    269727,
-    87941,
-    194756,
-    359740,
-    210510,
-    73626,
-    65002,
-    110110
+    198856,
+    374652,
+    221906,
+    76720,
+    82581,
+    151967,
+    135899,
+    67525
    ]
   },
   {
    "name": "모트라인",
    "channel_id": "UCMTZqwCdw9Nynw9BkCgfeRQ",
-   "title": "그랜저 하이브리드 산 김에, 밤마다 부업으로 택시를 시작해봤다",
-   "url": "https://www.youtube.com/watch?v=5-74zz_AXYA",
-   "published": "2026-12-25T23:00:27+00:00",
-   "views": 82848,
-   "summary": "국내 유일 그랜저 택시, 수입은 얼마?",
+   "title": "3천만원에 전기차 사니, 가족 7명이 행복해졌다",
+   "url": "https://www.youtube.com/watch?v=voQLqL2AApM",
+   "published": "2026-12-28T23:00:12+00:00",
+   "views": 77441,
+   "summary": "",
    "spark": [
-    301598,
-    70218,
-    183396,
-    201175,
-    298061,
-    24963,
-    66983,
-    82848
+    70394,
+    183795,
+    204054,
+    299833,
+    25363,
+    69221,
+    86812,
+    77441
    ]
   },
   {
    "name": "비피디",
    "channel_id": "UCrOl7IuctoHW0iW-Gozj4EQ",
-   "title": "2027년에 무조건 테슬라 FSD 될까요? 국회에 가서 물어봤습니다!",
-   "url": "https://www.youtube.com/watch?v=SHEPGh_RTAk",
-   "published": "2026-12-27T23:00:03+00:00",
-   "views": 49282,
-   "summary": "모델 Y FSD 미적용 이유, 국회서 질의",
+   "title": "싼타페 깡통 찾았습니다!!! 3천만원대 가격이면 무조건 이거야",
+   "url": "https://www.youtube.com/watch?v=nS2pb1HKJ-8",
+   "published": "2026-12-29T09:15:45+00:00",
+   "views": 51810,
+   "summary": "",
    "spark": [
-    250886,
-    260294,
-    121530,
-    49282
+    266490,
+    130431,
+    71863,
+    72292,
+    51810
    ]
   },
   {
    "name": "차플레이",
    "channel_id": "UC3EoxBWACw1aMJca4OKhFUg",
-   "title": "신형 메르세데스-벤츠 GLS 시승기… 솔직히 이 정도면 GV90보다 훨씬 낫다?",
-   "url": "https://www.youtube.com/watch?v=t9S5EzT0lQ8",
-   "published": "2026-12-27T23:00:23+00:00",
-   "views": 31043,
-   "summary": "신형 벤츠 GLS 시승, GV90과 비교",
+   "title": "영하권 추위에 충전 한 번으로 000km? 테슬라 모델 Y L, 배터리 바닥날 때까지 달려본 진짜 전비와 주행거리!",
+   "url": "https://www.youtube.com/watch?v=MLRvEtxZNpo",
+   "published": "2026-12-28T23:00:03+00:00",
+   "views": 52990,
+   "summary": "",
    "spark": [
-    101470,
-    248471,
-    232119,
-    6693,
-    105853,
-    109431,
-    119381,
-    31043
+    249429,
+    233026,
+    6772,
+    110193,
+    111244,
+    130086,
+    36169,
+    52990
    ]
   }
  ],
- "collected": "2026-12-29T07:03:21+00:00"
+ "collected": "2026-12-29T17:13:00+00:00"
 }
