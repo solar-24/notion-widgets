@@ -1,117 +1,117 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
   {
    "region": "국내",
-   "src": "헤럴드경제",
-   "title": "무뇨스 현대차 사장 \"역대 최대 규모 신차로 승부\"",
-   "date": "12/30",
-   "url": "https://biz.heraldcorp.com/article/10984396"
+   "src": "뉴스1",
+   "title": "박용진 \"테슬라 FSD 국내 도입, 안전성 전제로 풀어야\"",
+   "date": "12/31",
+   "url": "https://www.news1.kr/politics/pm-bai-comm/6404277"
+  },
+  {
+   "region": "미국",
+   "src": "CBT News",
+   "title": "트럼프, 중국차 美 판매 2042년까지 금지 법안 서명",
+   "date": "12/31",
+   "url": "https://www.cbtnews.com/cbt-automotive-newscast-december-31-2026/"
   },
   {
    "region": "중국",
    "src": "CnEVPost",
-   "title": "테슬라 상하이 공장, 올해 첫 연 100만 대 생산 돌파",
-   "date": "12/30",
-   "url": "https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026/"
-  },
-  {
-   "region": "미국",
-   "src": "Carscoops",
-   "title": "테슬라, 사이버캡 되팔기 금지 · 어기면 5만 달러 벌금",
-   "date": "12/30",
-   "url": "https://www.carscoops.com/2359696/tesla-cybercab-resale-ban/"
+   "title": "니오, 배터리 교환소 4,524곳으로 한 해 마감 · 내년 1,000곳 추가",
+   "date": "12/31",
+   "url": "https://cnevpost.com/2026/12/31/nio-ends-2026-with-4524-battery-swap-stations-china/"
   },
   {
    "region": "국내",
-   "src": "머니투데이",
-   "title": "현대차·기아 판매 목표 '주춤' · 새해 승부수는 신차",
+   "src": "스포츠경향",
+   "title": "BYD는 자율주행 '평생 무료' · 2027년 한국 자율주행 골든타임",
    "date": "12/31",
-   "url": "https://supple.kr/news/cmyairvljzcgyvxa9frobdqoo"
+   "url": "https://sports.khan.co.kr/article/202612310905013/"
   },
   {
    "region": "유럽",
    "src": "Top Gear",
-   "title": "아이오닉 6 N vs 모델 3 퍼포먼스 맞대결 · 아이오닉 승",
-   "date": "12/30",
-   "url": "https://www.topgear.com/car-news/big-reads/battle-super-e-saloons-tesla-model-3-performance-vs-hyundai-ioniq-6-n"
+   "title": "시트로엥·르노·푸조, 레트로 전기차 부활 열풍의 이유",
+   "date": "12/31",
+   "url": "https://www.topgear.com/car-news/big-reads/vive-la-france-whats-behind-citroen-renault-and-peugeots-retro-revivals"
+  },
+  {
+   "region": "일본",
+   "src": "Car Watch",
+   "title": "시빅 타입R 커스텀 최전선 · 무겐·HKS 신품 총출동",
+   "date": "12/31",
+   "url": "https://car.watch.impress.co.jp/docs/news/2150902.html"
+  },
+  {
+   "region": "국내",
+   "src": "더트래커",
+   "title": "[2026 결산] 현대차 이익 17.7%↓·10년 만의 전면파업 · 로봇엔 더 베팅",
+   "date": "12/31",
+   "url": "https://thetracker.co.kr/View.aspx?No=4381242"
+  },
+  {
+   "region": "미국",
+   "src": "Carscoops",
+   "title": "GM 특허, 차량 탈취범을 그대로 경찰서로 '배달'",
+   "date": "12/29",
+   "url": "https://www.carscoops.com/2359448/gm-carjackers-driven-police-station/"
   },
   {
    "region": "중국",
    "src": "CnEVPost",
-   "title": "샤오펑, 해외 판매 첫 연 10만 대 돌파 · 내년 2배 목표",
-   "date": "12/30",
-   "url": "https://cnevpost.com/2026/12/30/xpeng-tops-100000-annual-overseas-sales-first-time/"
+   "title": "상하이, 전기차 무료 번호판 2027년 연장 · 법인은 제외",
+   "date": "12/31",
+   "url": "https://cnevpost.com/2026/12/31/shanghai-extends-free-ev-plate-2027-ends-corporate-buyers/"
   },
   {
    "region": "국내",
-   "src": "뉴데일리",
-   "title": "\"전기차 휴대용 충전기, 멀티탭에 꽂지 마세요\" · 30분 만에 93.8℃",
-   "date": "12/30",
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050374.html"
+   "src": "마이데일리",
+   "title": "총수들 새해 첫 행보 · 정의선 회장은 CES 2027로",
+   "date": "12/31",
+   "url": "https://www.mydaily.co.kr/page/view/2026123114155795863"
+  },
+  {
+   "region": "유럽",
+   "src": "Top Gear",
+   "title": "'원조 핫해치' 1세대 골프 GTI가 영웅인 이유",
+   "date": "12/31",
+   "url": "https://www.topgear.com/car-news/retro/certified-legend-why-mk1-vw-golf-gti-a-proper-hero-car"
+  },
+  {
+   "region": "미국",
+   "src": "GCN",
+   "title": "GM, 美 판매 1위 수성 전망 · 토요타와 격차 13.5만 대로 좁혀져",
+   "date": "12/29",
+   "url": "https://gcn.com/gm-ends-2026-atop-sales-toyota/24343/"
   },
   {
    "region": "일본",
    "src": "Response",
-   "title": "2026 SDV 트렌드 · 토요타 아린 50차종 확대, 닛산·혼다 공동개발",
-   "date": "12/30",
-   "url": "https://response.jp/article/2026/12/30/420872.html"
-  },
-  {
-   "region": "미국",
-   "src": "Carscoops",
-   "title": "기아, CES 2027서 PBV 차체 교체 기술·물류 로봇 공개",
-   "date": "12/30",
-   "url": "https://www.carscoops.com/2357661/kia-ces-2027-pbv-concepts-easy-swap-bodies/"
-  },
-  {
-   "region": "국내",
-   "src": "스타뉴스",
-   "title": "연말 중고차 시세 하락 · 아반떼·카니발·E클래스 줄줄이",
-   "date": "12/30",
-   "url": "https://www.starnewskorea.com/business-life/2026/12/30/2026123009170862686"
+   "title": "2026 신형차 기사 베스트5 · 1위는 토요다 회장 '싸움은 산다'",
+   "date": "12/31",
+   "url": "https://response.jp/article/2026/12/31/420897.html"
   },
   {
    "region": "중국",
-   "src": "CnEVPost",
-   "title": "중국 12월 1~27일 NEV 소매 6% 감소 · 침투율 69.5%",
-   "date": "12/30",
-   "url": "https://cnevpost.com/2026/12/30/china-nev-retail-dec-1-27-2026/"
-  },
-  {
-   "region": "미국",
-   "src": "Carscoops",
-   "title": "미국 연비 공식 사이트 FuelEconomy.gov 장기 먹통",
-   "date": "12/30",
-   "url": "https://www.carscoops.com/2360323/fueleconomy-dot-gov-down/"
-  },
-  {
-   "region": "일본",
-   "src": "Top Gear",
-   "title": "닛산 신형 엘그란드 시승 · e-POWER 4WD 플래그십 MPV",
+   "src": "CarNewsChina",
+   "title": "BYD \"시장 열리면 미국에서 생산하겠다\"",
    "date": "12/29",
-   "url": "https://www.topgear.com/car-reviews/nissan/elgrand/first-drive"
+   "url": "https://carnewschina.com/2026/12/29/byd-offers-to-build-cars-in-america-as-ban-to-2042-awaits-trumps-signature/"
   },
   {
    "region": "국내",
-   "src": "모터그래프",
-   "title": "독자들이 뽑은 2026 올해의 차 10선 · 투싼·셀토스 등",
-   "date": "12/30",
-   "url": "https://www.motorgraph.com/news/articleView.html?idxno=45238"
+   "src": "오토놀로지",
+   "title": "지리·샤오펑·체리·장성·립모터, 내년 한국 상륙 예고",
+   "date": "12/29",
+   "url": "https://autonology.co.kr/news/chinese-automakers-korea-market-expansion-2027/"
   },
   {
    "region": "유럽",
-   "src": "Carscoops",
-   "title": "포르쉐, PDK 수동 단 현대판 930 '웨일테일' 검토설",
+   "src": "Top Gear",
+   "title": "부가티 몰스하임 본사 내부 공개",
    "date": "12/30",
-   "url": "https://www.carscoops.com/2359708/porsche-modern-930-whaletail-pdk-manual/"
-  },
-  {
-   "region": "중국",
-   "src": "CnEVPost",
-   "title": "립모터, 궈쉬안과 3년 100GWh 배터리 공급 계약",
-   "date": "12/30",
-   "url": "https://cnevpost.com/2026/12/30/leapmotor-signs-100-gwh-battery-deal-gotion/"
+   "url": "https://www.topgear.com/car-news/supercars/mates-place-take-a-look-inside-bugattis-molsheim-hq"
   }
  ]
 }
