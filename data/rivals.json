@@ -1,24 +1,24 @@
 {
- "updated": "2027-01-02 02:21",
+ "updated": "2027-01-02 08:32",
  "note": "시간당 조회수 ÷ 10,000 (시간당 1만 회 = 100%) · 수집 시점 기준",
  "channels": [
   {
    "name": "김한용의 MOCAR",
    "channel_id": "UCd5CdYxogKBwvv1xyuxhvZA",
-   "title": "새해 첫날부터 차가 퍼졌어요?! 그 배터리 쓰면 안되는데!… AGM과 MF를 열어봤습니다",
-   "url": "https://www.youtube.com/watch?v=JTmZXgXuhaQ",
-   "published": "2027-01-01T00:15:23+00:00",
-   "views": 239902,
-   "summary": "새해 방전 사고로 본 AGM·MF 배터리 비교",
+   "title": "새해 첫날 신형 번호판 대란! 이번엔 아파트 차단기를 바꿔라??...독일 미국 번호판과 비교하니 너무 안타깝다!",
+   "url": "https://www.youtube.com/watch?v=gqWUoNvgEEM",
+   "published": "2027-01-01T23:00:19+00:00",
+   "views": 4109,
+   "summary": "",
    "spark": [
-    158366,
-    597461,
-    90281,
-    291259,
-    307767,
-    62382,
-    119039,
-    239902
+    598407,
+    91123,
+    292887,
+    309332,
+    62761,
+    119931,
+    269665,
+    4109
    ]
   },
   {
@@ -27,91 +27,92 @@
    "title": "2026년 핸들링-코너링 모음 // 아카이브, 모음집, 급차선변경, 핸들링",
    "url": "https://www.youtube.com/watch?v=q21B9DP9Zyg",
    "published": "2026-12-31T00:48:45+00:00",
-   "views": 24928,
+   "views": 25289,
    "summary": "2026년 핸들링·코너링 테스트 모음집",
    "spark": [
-    697609,
-    270985,
-    520687,
-    123773,
-    222457,
-    36665,
-    78558,
-    24928
+    698080,
+    271248,
+    521738,
+    123950,
+    223040,
+    36724,
+    79284,
+    25289
    ]
   },
   {
    "name": "우파푸른하늘",
    "channel_id": "UCFUpTxU3nlGed-suY-FjjxA",
-   "title": "🚨KGM 렉스턴 국내 1호차 출고!🚨 4,390만원 미친 상품성입니다. 타보니 대박이네요!",
-   "url": "https://www.youtube.com/watch?v=DLXBj1o2wIM",
-   "published": "2026-12-31T23:00:27+00:00",
-   "views": 1108547,
-   "summary": "KGM 신형 렉스턴 국내 1호차 출고 시승기",
+   "title": "🔥렉스턴 4,390만원, 뷰익 E7 4,360만원… 그래도 쏘렌토·싼타페 사시겠어요?",
+   "url": "https://www.youtube.com/watch?v=oVw2q7oyM4s",
+   "published": "2027-01-01T23:00:29+00:00",
+   "views": 2139,
+   "summary": "",
    "spark": [
-    178116,
-    205212,
-    90482,
-    67757,
-    272887,
-    76420,
-    40078,
-    1108547
+    207021,
+    90806,
+    68155,
+    273163,
+    77326,
+    40512,
+    1185135,
+    2139
    ]
   },
   {
    "name": "모트라인",
    "channel_id": "UCMTZqwCdw9Nynw9BkCgfeRQ",
-   "title": "돈 없어서 벤츠 삽니다..😭 현대차는 제발 참고해 주세요!!",
-   "url": "https://www.youtube.com/watch?v=uXfSh3CKqw0",
-   "published": "2026-12-31T23:00:04+00:00",
-   "views": 74465,
-   "summary": "현대차보다 가성비 좋은 벤츠, 그 이유는?",
+   "title": "테슬라 한 번 충전으로 1000km 간다길래, 옆에 타봤습니다",
+   "url": "https://www.youtube.com/watch?v=CesPQjmPLdk",
+   "published": "2027-01-01T23:00:00+00:00",
+   "views": 1302,
+   "summary": "",
    "spark": [
-    303440,
-    26355,
-    73745,
-    93587,
-    221090,
-    123169,
-    103248,
-    74465
+    26374,
+    73854,
+    93754,
+    224675,
+    123762,
+    104313,
+    78324,
+    1302
    ]
   },
   {
    "name": "비피디",
    "channel_id": "UCrOl7IuctoHW0iW-Gozj4EQ",
-   "title": "테슬라 모델Y 퍼포먼스 국내 1호차! 실물 완전 미쳤다... (feat.이특)",
-   "url": "https://www.youtube.com/watch?v=oiZdqAcghw0",
-   "published": "2026-12-31T23:00:05+00:00",
-   "views": 78218,
-   "summary": "테슬라 모델Y 퍼포먼스 국내 1호차 실물 리뷰",
+   "title": "가격 차이 단 3만원!!! \"이러면 싼타페 왜 사요?\" 렉스턴 PHEV vs 싼타페 하이브리드",
+   "url": "https://www.youtube.com/watch?v=QbTxNMros-U",
+   "published": "2027-01-01T23:00:07+00:00",
+   "views": 1803,
+   "summary": "",
    "spark": [
-    143896,
-    145219,
-    92645,
-    78218
+    144092,
+    146256,
+    93380,
+    84147,
+    1803
    ]
   },
   {
    "name": "차플레이",
    "channel_id": "UC3EoxBWACw1aMJca4OKhFUg",
-   "title": "테슬라, 새해 첫날부터 가격 또 올렸다! 4999만 원 모델 Y만 동결한 진짜 이유… 4월에는 오를 수 있다?",
-   "url": "https://www.youtube.com/watch?v=ap23AM8dF0E",
-   "published": "2027-01-01T09:49:27+00:00",
-   "views": 106892,
-   "summary": "테슬라 새해 가격 인상과 모델Y 동결의 이유",
+   "title": "레벨 2++ 품고 쏟아지는 2027 수입 신차 총정리! BMW, 벤츠, 볼보부터… 중국 샤오펑까지?",
+   "url": "https://www.youtube.com/watch?v=AFs6Xg663r8",
+   "published": "2027-01-01T23:00:19+00:00",
+   "views": 1287,
+   "summary": "",
    "spark": [
-    114840,
-    151701,
-    42745,
-    74462,
-    104864,
-    99568,
-    43836,
-    106892
+    152670,
+    43058,
+    75027,
+    105163,
+    101779,
+    46847,
+    129241,
+    1287
    ]
   }
  ],
- "collected": "2027-01-01T17:21:01+00:00"
+ "collected": "2027-01-01T23:32:58+00:00"
 }
