@@ -1,117 +1,124 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "region": "국내",
-   "src": "뉴스1",
-   "title": "박용진 \"테슬라 FSD 국내 도입, 안전성 전제로 풀어야\"",
-   "date": "12/31",
-   "url": "https://www.news1.kr/politics/pm-bai-comm/6404277"
-  },
-  {
-   "region": "미국",
-   "src": "CBT News",
-   "title": "트럼프, 중국차 美 판매 2042년까지 금지 법안 서명",
-   "date": "12/31",
-   "url": "https://www.cbtnews.com/cbt-automotive-newscast-december-31-2026/"
+   "src": "세계일보",
+   "title": "테슬라, 새해 첫날 모델Y·3 최대 170만원 기습 인상",
+   "date": "1/1",
+   "url": "https://www.segye.com/newsView/20270101508212"
   },
   {
    "region": "중국",
    "src": "CnEVPost",
-   "title": "니오, 배터리 교환소 4,524곳으로 한 해 마감 · 내년 1,000곳 추가",
+   "title": "립모터, 12월 11.9만 대 · 中 신생 전기차 첫 연 100만 대 돌파",
+   "date": "1/1",
+   "url": "https://cnevpost.com/2027/01/01/leapmotor-deliveries-dec-2026/"
+  },
+  {
+   "region": "미국",
+   "src": "Motor1",
+   "title": "공식 확정: 중국차, 2042년까지 미국 판매 금지",
    "date": "12/31",
-   "url": "https://cnevpost.com/2026/12/31/nio-ends-2026-with-4524-battery-swap-stations-china/"
+   "url": "https://www.motor1.com/news/820547/connected-vehicle-security-act-ban/"
   },
   {
    "region": "국내",
-   "src": "스포츠경향",
-   "title": "BYD는 자율주행 '평생 무료' · 2027년 한국 자율주행 골든타임",
-   "date": "12/31",
-   "url": "https://sports.khan.co.kr/article/202612310905013/"
+   "src": "스타뉴스",
+   "title": "中, 기계식 없는 매립형 도어핸들 금지 · 美 NHTSA도 370만 대 조사",
+   "date": "1/1",
+   "url": "https://www.starnewskorea.com/business-life/2027/01/01/2027010115092295247"
   },
   {
    "region": "유럽",
    "src": "Top Gear",
-   "title": "시트로엥·르노·푸조, 레트로 전기차 부활 열풍의 이유",
-   "date": "12/31",
-   "url": "https://www.topgear.com/car-news/big-reads/vive-la-france-whats-behind-citroen-renault-and-peugeots-retro-revivals"
+   "title": "2027년 기대되는 신차 27종 · 줄리에타·전기 TT 등",
+   "date": "1/1",
+   "url": "https://www.topgear.com/car-news/first-look/27-new-cars-be-excited-2027"
   },
   {
    "region": "일본",
    "src": "Car Watch",
-   "title": "시빅 타입R 커스텀 최전선 · 무겐·HKS 신품 총출동",
-   "date": "12/31",
-   "url": "https://car.watch.impress.co.jp/docs/news/2150902.html"
-  },
-  {
-   "region": "국내",
-   "src": "더트래커",
-   "title": "[2026 결산] 현대차 이익 17.7%↓·10년 만의 전면파업 · 로봇엔 더 베팅",
-   "date": "12/31",
-   "url": "https://thetracker.co.kr/View.aspx?No=4381242"
-  },
-  {
-   "region": "미국",
-   "src": "Carscoops",
-   "title": "GM 특허, 차량 탈취범을 그대로 경찰서로 '배달'",
-   "date": "12/29",
-   "url": "https://www.carscoops.com/2359448/gm-carjackers-driven-police-station/"
-  },
-  {
-   "region": "중국",
-   "src": "CnEVPost",
-   "title": "상하이, 전기차 무료 번호판 2027년 연장 · 법인은 제외",
-   "date": "12/31",
-   "url": "https://cnevpost.com/2026/12/31/shanghai-extends-free-ev-plate-2027-ends-corporate-buyers/"
-  },
-  {
-   "region": "국내",
-   "src": "마이데일리",
-   "title": "총수들 새해 첫 행보 · 정의선 회장은 CES 2027로",
-   "date": "12/31",
-   "url": "https://www.mydaily.co.kr/page/view/2026123114155795863"
-  },
-  {
-   "region": "유럽",
-   "src": "Top Gear",
-   "title": "'원조 핫해치' 1세대 골프 GTI가 영웅인 이유",
-   "date": "12/31",
-   "url": "https://www.topgear.com/car-news/retro/certified-legend-why-mk1-vw-golf-gti-a-proper-hero-car"
-  },
-  {
-   "region": "미국",
-   "src": "GCN",
-   "title": "GM, 美 판매 1위 수성 전망 · 토요타와 격차 13.5만 대로 좁혀져",
-   "date": "12/29",
-   "url": "https://gcn.com/gm-ends-2026-atop-sales-toyota/24343/"
-  },
-  {
-   "region": "일본",
-   "src": "Response",
-   "title": "2026 신형차 기사 베스트5 · 1위는 토요다 회장 '싸움은 산다'",
-   "date": "12/31",
-   "url": "https://response.jp/article/2026/12/31/420897.html"
-  },
-  {
-   "region": "중국",
-   "src": "CarNewsChina",
-   "title": "BYD \"시장 열리면 미국에서 생산하겠다\"",
-   "date": "12/29",
-   "url": "https://carnewschina.com/2026/12/29/byd-offers-to-build-cars-in-america-as-ban-to-2042-awaits-trumps-signature/"
+   "title": "스바루, 일본 사양 임프레자 2027년 여름 생산 종료",
+   "date": "1/1",
+   "url": "https://car.watch.impress.co.jp/docs/news/2167800.html"
   },
   {
    "region": "국내",
    "src": "오토놀로지",
-   "title": "지리·샤오펑·체리·장성·립모터, 내년 한국 상륙 예고",
-   "date": "12/29",
-   "url": "https://autonology.co.kr/news/chinese-automakers-korea-market-expansion-2027/"
+   "title": "하이브리드 개소세 감면 17년 만에 종료 · 판매 감소 우려",
+   "date": "12/31",
+   "url": "https://autonology.co.kr/news/hybrid-tax-break-ends-2027"
+  },
+  {
+   "region": "중국",
+   "src": "EVXL",
+   "title": "BYD 2026년 460만 대 '제자리' · 수출 76%↑에 내수 부진 가려져",
+   "date": "1/1",
+   "url": "https://evxl.co/2027/01/01/byd-2026-sales-4-6-million-exports-hide-slide-at-home/"
+  },
+  {
+   "region": "미국",
+   "src": "Motor1",
+   "title": "신형 머스탱 코브라, 포드가 흘린 출시 시점 단서 엇갈려",
+   "date": "12/31",
+   "url": "https://motor1.com/news/820575/ford-mustang-cobra-timeline-dates"
+  },
+  {
+   "region": "국내",
+   "src": "진일보",
+   "title": "정의선 회장 새해 첫 무대는 CES 2027 · 로봇 사업 시험대",
+   "date": "1/2",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000100121"
   },
   {
    "region": "유럽",
-   "src": "Top Gear",
-   "title": "부가티 몰스하임 본사 내부 공개",
+   "src": "Carscoops",
+   "title": "아우디, 독일서 레벨4 자율주행 시험 승인 · 고속도로 130km/h",
+   "date": "1/1",
+   "url": "https://www.carscoops.com/2359158/audi-level-4-autonomy-germany/"
+  },
+  {
+   "region": "일본",
+   "src": "Motor1",
+   "title": "마쓰다 사이버 공격 · 임직원·딜러 계정 1만여 건 유출",
+   "date": "1/1",
+   "url": "https://www.motor1.com/news/820594/mazda-cyberattack-dealership-systems/"
+  },
+  {
+   "region": "중국",
+   "src": "CarNewsChina",
+   "title": "화웨이, 아이토 이어 상계 브랜드 주도권도 상하이차에 넘기나",
+   "date": "1/1",
+   "url": "https://carnewschina.com/2027/01/01/after-aito-huawei-reportedly-hands-control-of-a-second-hima-brand-to-its-carmaker-partner/"
+  },
+  {
+   "region": "국내",
+   "src": "Carscoops",
+   "title": "신형 스포티지·코나 앞세운 현대차그룹 2027 신차 공세",
    "date": "12/30",
-   "url": "https://www.topgear.com/car-news/supercars/mates-place-take-a-look-inside-bugattis-molsheim-hq"
+   "url": "https://www.carscoops.com/2360059/kia-sportage-kona-report/"
+  },
+  {
+   "region": "미국",
+   "src": "Motor1",
+   "title": "토요타, 2027년 미국 신차 8종 총정리 · GR GT·전기 하이랜더",
+   "date": "1/1",
+   "url": "https://www.motor1.com/features/820537/new-toyota-models-2027/"
+  },
+  {
+   "region": "유럽",
+   "src": "Auto Express",
+   "title": "놓치면 안 될 2027 신차 27종 · 전기 M3 1월 6일 공개",
+   "date": "1/1",
+   "url": "https://www.autoexpress.co.uk/features/371263/dont-miss-27-biggest-new-car-launches-coming-2027"
+  },
+  {
+   "region": "일본",
+   "src": "Car Watch",
+   "title": "다이하츠 경차용 2세대 'e-SMART 하이브리드' 해부",
+   "date": "1/1",
+   "url": "https://car.watch.impress.co.jp/docs/news/2168687.html"
   }
  ]
 }
